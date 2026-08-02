@@ -1,6 +1,6 @@
-# 🥗 Healthy Recipes
+# 🍽️ Recipe Collection
 
-A curated collection of 43 healthy recipes — browse, search, and filter by category, diet, nutrition, and more. Built as a static site for GitHub Pages.
+A curated collection of 43 sweet and savory recipes — browse, search, and filter by category, diet, nutrition, and more. Built as a static site for GitHub Pages.
 
 🔗 **Live Demo**: https://migueljrodrigues.github.io/healthy-recipes/
 

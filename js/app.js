@@ -4,8 +4,8 @@
   // ── i18n ──
   const translations = {
     en: {
-      siteTitle: '🥗 Healthy Recipes',
-      siteSubtitle: 'A curated collection of nutritious & delicious recipes',
+      siteTitle: '🍽️ Recipe Collection',
+      siteSubtitle: 'A curated collection of sweet & savory recipes',
       searchPlaceholder: 'Search recipes, ingredients, tags...',
       categoryLabel: 'Category',
       dietLabel: 'Diet',
@@ -37,8 +37,8 @@
       viewSource: '🔗 View original source',
     },
     pt: {
-      siteTitle: '🥗 Receitas Saudáveis',
-      siteSubtitle: 'Uma coleção de receitas nutritivas e deliciosas',
+      siteTitle: '🍽️ Coleção de Receitas',
+      siteSubtitle: 'Uma coleção de receitas doces e salgadas',
       searchPlaceholder: 'Pesquisar receitas, ingredientes, tags...',
       categoryLabel: 'Categoria',
       dietLabel: 'Dieta',

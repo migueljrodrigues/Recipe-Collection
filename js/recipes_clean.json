@@ -3023,5 +3023,239 @@
         ]
       }
     }
+  },
+  {
+    "id": 44,
+    "source": "https://www.facebook.com/reel/1286581623591111",
+    "translations": {
+      "en": {
+        "title": "Almond Egg White Roll Cake",
+        "description": "A high-protein, sugar-free, gluten-free roll cake made with whipped egg whites, cornstarch, lemon, and almonds — ideal as a post-workout dessert.",
+        "tags": ["dessert", "high-protein", "gluten-free", "sugar-free", "baked", "post-workout"],
+        "servings": "",
+        "prepTime": "30 min",
+        "nutrition": null,
+        "ingredients": [
+          "300ml egg whites or 10 egg whites",
+          "1 tbsp cornstarch",
+          "1 dessert spoon lemon juice",
+          "Almonds, as needed",
+          "Sugar-free jam, as needed (the source used 0% sugar pumpkin jam)"
+        ],
+        "instructions": [
+          "Preheat the oven to 180°C (356°F).",
+          "Beat the egg whites with the lemon juice until stiff peaks form.",
+          "Add the cornstarch and beat a little more to incorporate it.",
+          "Spread the mixture on a baking tray lined with parchment paper and smooth it out evenly.",
+          "Bake for 20 minutes.",
+          "Meanwhile, place a sheet of parchment paper on a work surface and dust it with cornstarch or powdered sugar.",
+          "Turn the baked egg white sheet onto the parchment, spread with sugar-free jam, and sprinkle with toasted sliced almonds.",
+          "Roll it up and leave it wrapped for a few minutes.",
+          "Unroll, spread a little more jam on top, and finish with more almonds."
+        ]
+      },
+      "pt": {
+        "title": "Torta de Claras com Amêndoa",
+        "description": "Uma torta de claras com amêndoa, sem açúcar, sem glúten e sem farinha — muito nutritiva, rica em proteína e ótima para recuperação muscular.",
+        "tags": ["sobremesa", "proteína-alta", "sem-glúten", "sem-açúcar", "assado", "pós-treino"],
+        "servings": "",
+        "prepTime": "30 min",
+        "nutrition": null,
+        "ingredients": [
+          "300ml de claras ou 10 claras",
+          "1 colher de sopa de amido de milho",
+          "1 colher de sobremesa de sumo de limão",
+          "Amêndoas, q.b.",
+          "Compota sem açúcar, q.b. (a fonte usou doce de abóbora 0% açúcar)"
+        ],
+        "instructions": [
+          "Pré-aqueça o forno a 180°C.",
+          "Bata bem as claras com o sumo de limão até ficarem em castelo.",
+          "Acrescente o amido de milho e bata mais um pouco para envolver.",
+          "Deite o preparado num tabuleiro forrado com papel vegetal e alise de forma uniforme.",
+          "Leve ao forno durante 20 minutos.",
+          "Entretanto, coloque papel vegetal numa mesa e polvilhe com amido de milho ou açúcar em pó.",
+          "Vire a base de claras para o papel vegetal, barre com compota sem açúcar e polvilhe com amêndoa laminada tostada.",
+          "Enrole e deixe repousar alguns minutos enrolada no papel.",
+          "Desenrole, volte a barrar por cima com compota e polvilhe com mais amêndoas."
+        ]
+      }
+    }
+  },
+  {
+    "id": 45,
+    "source": "https://www.facebook.com/reel/1376275244645505",
+    "translations": {
+      "en": {
+        "title": "Homemade Oreo Cookies",
+        "description": "A homemade Oreo-style cookie sandwich made from simple pantry ingredients — no additives, preservatives, or artificial colors.",
+        "tags": ["dessert", "cookies", "chocolate", "baked", "snack"],
+        "servings": "",
+        "prepTime": "45 min",
+        "nutrition": null,
+        "ingredients": [
+          "Flour",
+          "Cocoa powder",
+          "Baking soda",
+          "Salt",
+          "Sugar",
+          "Butter",
+          "1 egg",
+          "Powdered sugar",
+          "Vanilla extract",
+          "Pinch of salt for the filling"
+        ],
+        "instructions": [
+          "In a food processor or mixer, combine the flour, cocoa powder, baking soda, salt, and sugar.",
+          "Add the butter a few pieces at a time, then add the egg and mix until a dough forms.",
+          "Shape the dough into a flat disc, wrap it, and chill for 30 minutes until firm.",
+          "Preheat the oven to 375°F (190°C) and line baking sheets with parchment paper.",
+          "Roll the dough to 1/8-inch thick and cut into 2-inch circles, or roll tablespoon-size balls and flatten them. Chill the shaped cookies for 10 minutes.",
+          "Bake for 9-10 minutes, rotating halfway, until set. Let cool completely.",
+          "Beat butter and vanilla until smooth, then add powdered sugar and salt and whip until light and fluffy.",
+          "Add 1 teaspoon of filling between two cookies, gently press to spread, and repeat.",
+          "Enjoy fresh or store airtight for up to 5 days."
+        ]
+      },
+      "pt": {
+        "title": "Bolachas Oreo Caseiras",
+        "description": "Uma bolacha tipo Oreo feita em casa com ingredientes simples da despensa — sem aditivos, conservantes ou corantes artificiais.",
+        "tags": ["sobremesa", "bolachas", "chocolate", "assado", "lanche"],
+        "servings": "",
+        "prepTime": "45 min",
+        "nutrition": null,
+        "ingredients": [
+          "Farinha",
+          "Cacau em pó",
+          "Bicarbonato de sódio",
+          "Sal",
+          "Açúcar",
+          "Manteiga",
+          "1 ovo",
+          "Açúcar em pó",
+          "Extrato de baunilha",
+          "Pitada de sal para o recheio"
+        ],
+        "instructions": [
+          "Num processador ou batedeira, misture a farinha, o cacau em pó, o bicarbonato de sódio, o sal e o açúcar.",
+          "Adicione a manteiga em pedaços aos poucos, depois junte o ovo e misture até formar uma massa.",
+          "Forme um disco achatado, embrulhe e leve ao frio durante 30 minutos até ficar firme.",
+          "Pré-aqueça o forno a 190°C e forre tabuleiros com papel vegetal.",
+          "Estenda a massa até ficar com cerca de 3 mm de espessura e corte em círculos de cerca de 5 cm, ou faça bolinhas do tamanho de uma colher de sopa e achate-as. Leve as bolachas já moldadas ao frio durante 10 minutos.",
+          "Leve ao forno por 9-10 minutos, rodando a meio, até ficarem firmes. Deixe arrefecer completamente.",
+          "Bata a manteiga com a baunilha até ficar liso, depois adicione o açúcar em pó e o sal e bata até ficar leve e fofo.",
+          "Coloque 1 colher de chá de recheio entre duas bolachas, pressione suavemente para espalhar e repita.",
+          "Sirva fresco ou guarde num recipiente hermético por até 5 dias."
+        ]
+      }
+    }
+  },
+  {
+    "id": 46,
+    "source": "https://www.facebook.com/reel/1064264286036680",
+    "translations": {
+      "en": {
+        "title": "Quindim",
+        "description": "A classic Brazilian dessert made with egg yolks, coconut, butter, and sugar — glossy, creamy, and rich.",
+        "tags": ["dessert", "brazilian", "traditional", "custard", "sweet"],
+        "servings": "",
+        "prepTime": "1 hr + chilling",
+        "nutrition": null,
+        "ingredients": [
+          "20 egg yolks, sifted (about 400g)",
+          "60g salted butter, at room temperature",
+          "160g fresh grated coconut",
+          "400g granulated sugar",
+          "Honey, karo syrup, or butter and sugar for greasing the mold",
+          "18-20 cm pudding mold"
+        ],
+        "instructions": [
+          "Grease the mold with honey, karo syrup, or butter and sugar.",
+          "Mix the yolks, butter, coconut, and sugar until well combined.",
+          "Pour the mixture into the prepared mold.",
+          "Bake using the full method from the source site, following the detailed directions and tips for a smooth, glossy quindim.",
+          "Let cool, unmold, and serve chilled or at room temperature."
+        ]
+      },
+      "pt": {
+        "title": "Quindim",
+        "description": "Um doce clássico da confeitaria brasileira feito com gemas, coco, manteiga e açúcar — brilhante, cremoso e rico.",
+        "tags": ["sobremesa", "brasileiro", "tradicional", "creme", "doce"],
+        "servings": "",
+        "prepTime": "1 h + arrefecimento",
+        "nutrition": null,
+        "ingredients": [
+          "20 gemas peneiradas (cerca de 400g)",
+          "60g de manteiga com sal, em temperatura ambiente",
+          "160g de coco fresco ralado",
+          "400g de açúcar refinado",
+          "Mel, xarope karo ou manteiga e açúcar para untar a forma",
+          "Forma de pudim de 18 a 20 cm de diâmetro"
+        ],
+        "instructions": [
+          "Unte a forma com mel, xarope karo ou manteiga e açúcar.",
+          "Misture as gemas, a manteiga, o coco e o açúcar até ficar bem combinado.",
+          "Deite a mistura na forma preparada.",
+          "Asse seguindo o método completo indicado na fonte, com as dicas detalhadas para um quindim liso e brilhante.",
+          "Deixe arrefecer, desenforme e sirva frio ou à temperatura ambiente."
+        ]
+      }
+    }
+  },
+  {
+    "id": 47,
+    "source": "https://www.facebook.com/reel/1001963578989287",
+    "translations": {
+      "en": {
+        "title": "Custard Oat Cake",
+        "description": "A simple custard-style cake made with eggs, sugar, butter, and a touch of honey — baked low and slow for a soft finish.",
+        "tags": ["dessert", "cake", "baked", "simple", "sweet"],
+        "servings": "",
+        "prepTime": "35 min",
+        "nutrition": null,
+        "ingredients": [
+          "3 eggs",
+          "1 tsp sugar for the yolks",
+          "1 tbsp sugar for the whites",
+          "Butter for greasing",
+          "A drizzle of honey"
+        ],
+        "instructions": [
+          "Grease the baking dish with butter and a drizzle of honey.",
+          "Separate the eggs.",
+          "Beat the yolks with 1 teaspoon of sugar and set aside.",
+          "Beat the whites with 1 tablespoon of sugar until soft peaks form.",
+          "Fold the yolks into the whites gently.",
+          "Pour into the prepared dish.",
+          "Bake covered over low heat, or in a low oven, until set and lightly golden.",
+          "Serve warm or chilled."
+        ]
+      },
+      "pt": {
+        "title": "Bolo Cremoso de Ovos",
+        "description": "Um bolo simples, cremoso e delicado feito com ovos, açúcar, manteiga e um toque de mel — assado lentamente para uma textura macia.",
+        "tags": ["sobremesa", "bolo", "assado", "simples", "doce"],
+        "servings": "",
+        "prepTime": "35 min",
+        "nutrition": null,
+        "ingredients": [
+          "3 ovos",
+          "1 colher (chá) de açúcar para as gemas",
+          "1 colher (sopa) de açúcar para as claras",
+          "Manteiga para untar",
+          "Fio de mel"
+        ],
+        "instructions": [
+          "Unte a forma com manteiga e um fio de mel.",
+          "Separe os ovos.",
+          "Bata as gemas com 1 colher de chá de açúcar e reserve.",
+          "Bata as claras com 1 colher de sopa de açúcar até formar picos leves.",
+          "Envolva delicadamente as gemas nas claras.",
+          "Deite na forma preparada.",
+          "Asse tapado em lume baixo, ou em forno baixo, até ficar firme e levemente dourado.",
+          "Sirva morno ou frio."
+        ]
+      }
+    }
   }
 ]
