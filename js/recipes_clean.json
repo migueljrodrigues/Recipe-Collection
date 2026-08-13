@@ -3257,5 +3257,697 @@
         ]
       }
     }
+  },
+  {
+    "id": 48,
+    "source": "https://www.facebook.com/reel/1544824077094567",
+    "translations": {
+      "en": {
+        "title": "Lemon Pavê with Ladyfingers",
+        "description": "A bright layered lemon pavê with champagne biscuits, silky lemon cream, and whipped cream cheese filling.",
+        "tags": ["dessert", "no-bake", "lemon", "cheesecake", "celebration"],
+        "servings": "",
+        "prepTime": "45 min + chilling",
+        "nutrition": null,
+        "ingredients": [
+          "--- Lemon Cream ---",
+          "4 egg yolks",
+          "1/2 cup granulated sugar",
+          "80 ml Sicilian lemon juice",
+          "60 g unsalted butter",
+          "zest of 1 Sicilian lemon",
+          "--- Syrup for Soaking ---",
+          "120 ml Sicilian lemon juice",
+          "120 ml water",
+          "60 g granulated sugar",
+          "--- Whipped Cream Filling ---",
+          "230 g cream cheese",
+          "250 ml heavy cream",
+          "30 g sugar",
+          "1 tsp vanilla",
+          "1 tsp lemon zest",
+          "3 tbsp prepared lemon cream",
+          "--- Assembly ---",
+          "2 packets ladyfinger biscuits"
+        ],
+        "instructions": [
+          "For the lemon cream, combine the egg yolks, sugar, and lemon juice in a saucepan over medium heat and cook, stirring, until thickened.",
+          "Remove from the heat and add the cold butter and lemon zest. Stir until smooth and let cool.",
+          "For the soaking syrup, combine the lemon juice, water, and sugar in a saucepan over medium heat until the sugar dissolves. Let cool completely.",
+          "For the whipped filling, whip the heavy cream with the sugar and vanilla until thick.",
+          "In another bowl, beat the cream cheese with 3 tablespoons of the lemon cream and the lemon zest.",
+          "Fold the cream cheese mixture into the whipped cream until combined.",
+          "Quickly dip the ladyfingers into the cooled lemon syrup.",
+          "Assemble in layers of soaked biscuits and cream mixture, repeating until the dish is filled.",
+          "Chill well before serving."
+        ]
+      },
+      "pt": {
+        "title": "Pavê de Limão com Bolacha Champanhe",
+        "description": "Um pavê de limão fresco e cremoso com bolachas champanhe, creme de limão e creme batido com cream cheese.",
+        "tags": ["sobremesa", "sem-forno", "limão", "cheesecake", "celebração"],
+        "servings": "",
+        "prepTime": "45 min + frio",
+        "nutrition": null,
+        "ingredients": [
+          "--- Creme de Limão ---",
+          "4 gemas",
+          "1/2 xícara de açúcar refinado",
+          "80 ml de suco de limão siciliano",
+          "60 g de manteiga sem sal",
+          "raspas de 1 limão siciliano",
+          "--- Calda para Molhar as Bolachas ---",
+          "120 ml de suco de limão siciliano",
+          "120 ml de água",
+          "60 g de açúcar refinado",
+          "--- Creme Batido ---",
+          "230 g de cream cheese",
+          "250 ml de creme de leite",
+          "30 g de açúcar",
+          "1 colher de chá de baunilha",
+          "1 colher de chá de raspas de limão",
+          "3 colheres de sopa do creme de limão preparado",
+          "--- Montagem ---",
+          "2 pacotes de bolachas champanhe"
+        ],
+        "instructions": [
+          "Para o creme de limão, junte as gemas, o açúcar e o suco de limão numa panela e cozinhe em fogo médio, mexendo, até engrossar.",
+          "Retire do fogo e adicione a manteiga gelada e as raspas de limão. Misture até ficar liso e deixe arrefecer.",
+          "Para a calda, misture o suco de limão, a água e o açúcar e leve ao fogo médio até o açúcar dissolver. Deixe esfriar.",
+          "Para o creme batido, bata o creme de leite com o açúcar e a baunilha até ganhar estrutura.",
+          "Noutro recipiente, bata o cream cheese com 3 colheres de sopa do creme de limão e as raspas de limão.",
+          "Envolva a mistura de cream cheese no creme batido.",
+          "Passe rapidamente as bolachas champanhe pela calda fria.",
+          "Monte em camadas de bolacha embebida e creme, repetindo até preencher o recipiente.",
+          "Leve ao frio antes de servir."
+        ]
+      }
+    }
+  },
+  {
+    "id": 49,
+    "source": "https://www.facebook.com/reel/1520679835948139",
+    "translations": {
+      "en": {
+        "title": "High Protein Yogurt Bars",
+        "description": "Frozen Greek yogurt bars with whey protein, honey, and vanilla. Simple, high protein, and easy to customize with toppings.",
+        "tags": ["dessert", "snack", "high-protein", "frozen", "quick"],
+        "servings": "4 bars",
+        "prepTime": "10 min + 1.5 hrs freezing",
+        "nutrition": {
+          "calories": 207,
+          "protein": "34g",
+          "fat": "1g",
+          "carbs": "17g",
+          "note": "Macros provided by the source; toppings not included."
+        },
+        "ingredients": [
+          "1.5 cups non-fat plain Greek yogurt",
+          "1 scoop French vanilla whey protein",
+          "1 tbsp raw honey",
+          "1 tsp vanilla extract",
+          "Optional toppings of your choice"
+        ],
+        "instructions": [
+          "Mix the Greek yogurt, whey protein, honey, and vanilla extract until smooth.",
+          "Spread the mixture into a lined small tray or container.",
+          "Add your favorite toppings if desired.",
+          "Freeze for at least 1.5 hours.",
+          "Slice into 4 bars and serve frozen."
+        ]
+      },
+      "pt": {
+        "title": "Barras de Iogurte com Alta Proteína",
+        "description": "Barras geladas de iogurte grego com proteína whey, mel e baunilha. Simples, ricas em proteína e fáceis de personalizar.",
+        "tags": ["sobremesa", "petisco", "proteína-alta", "congelado", "rápido"],
+        "servings": "4 barras",
+        "prepTime": "10 min + 1,5 h de congelação",
+        "nutrition": {
+          "calories": 207,
+          "protein": "34g",
+          "fat": "1g",
+          "carbs": "17g",
+          "note": "Macros fornecidos pela fonte; coberturas não incluídas."
+        },
+        "ingredients": [
+          "1,5 chávena de iogurte grego natural magro",
+          "1 scoop de proteína whey sabor baunilha",
+          "1 colher de sopa de mel cru",
+          "1 colher de chá de extrato de baunilha",
+          "Coberturas opcionais à escolha"
+        ],
+        "instructions": [
+          "Misture o iogurte grego, a proteína whey, o mel e o extrato de baunilha até ficar homogéneo.",
+          "Espalhe a mistura num pequeno tabuleiro ou recipiente forrado.",
+          "Adicione as coberturas que quiser, se usar.",
+          "Leve ao congelador por pelo menos 1 hora e meia.",
+          "Corte em 4 barras e sirva gelado."
+        ]
+      }
+    }
+  },
+  {
+    "id": 50,
+    "source": "https://www.facebook.com/reel/2187723895315217",
+    "translations": {
+      "en": {
+        "title": "Carnivore Cottage Cheese Lasagna",
+        "description": "A low-carb lasagna with a cottage cheese and egg pasta layer, beef filling, and melted cheese topping.",
+        "tags": ["main-course", "high-protein", "low-carb", "gluten-free", "beef", "cheese"],
+        "servings": "",
+        "prepTime": "50 min",
+        "nutrition": null,
+        "ingredients": [
+          "--- Pasta Layer ---",
+          "6 eggs",
+          "300 g cottage cheese",
+          "Salt to taste",
+          "--- Beef Filling ---",
+          "Sauteed onion",
+          "500 g ground beef",
+          "Salt, chimichurri, and black pepper",
+          "1 sachet natural tomato sauce",
+          "100 ml water",
+          "--- Assembly ---",
+          "About 9 slices mozzarella",
+          "Grated parmesan"
+        ],
+        "instructions": [
+          "Preheat the oven to 180°C (356°F). Use nonstick parchment or grease the pan very well.",
+          "Blend or whisk the eggs, cottage cheese, and salt until smooth.",
+          "Pour into a lined or well-greased tray and bake for 20 minutes to form the pasta layer.",
+          "Meanwhile, cook the ground beef with the sauteed onion, salt, chimichurri, and black pepper.",
+          "Add the tomato sauce and water and simmer until the filling is well combined.",
+          "Assemble with layers of the baked cottage cheese sheet, beef filling, and mozzarella.",
+          "Finish with grated parmesan.",
+          "Bake for about 10 more minutes until gratinated and bubbling."
+        ]
+      },
+      "pt": {
+        "title": "Lasanha Carnívora de Cottage",
+        "description": "Uma lasanha low-carb com massa de ovos e queijo cottage, recheio de carne moída e queijo gratinado por cima.",
+        "tags": ["prato-principal", "proteína-alta", "low-carb", "sem-glúten", "carne", "queijo"],
+        "servings": "",
+        "prepTime": "50 min",
+        "nutrition": null,
+        "ingredients": [
+          "--- Massa ---",
+          "6 ovos",
+          "300 g de queijo cottage",
+          "Sal a gosto",
+          "--- Carne Moída ---",
+          "Cebola refogada",
+          "500 g de carne moída",
+          "Sal, chimichurri e pimenta do reino",
+          "1 sachê de passata de tomate natural",
+          "100 ml de água",
+          "--- Montagem ---",
+          "Cerca de 9 fatias de queijo muçarela",
+          "Parmesão ralado"
+        ],
+        "instructions": [
+          "Pré-aqueça o forno a 180°C. Use papel antiaderente ou unte muito bem a forma.",
+          "Bata ou misture os ovos, o cottage e o sal até ficar homogéneo.",
+          "Deite numa forma forrada ou bem untada e leve ao forno por 20 minutos para formar a massa.",
+          "Entretanto, cozinhe a carne moída com a cebola refogada, o sal, o chimichurri e a pimenta do reino.",
+          "Adicione a passata e a água e deixe apurar.",
+          "Monte a lasanha em camadas de massa assada, carne moída e muçarela.",
+          "Finalize com parmesão ralado.",
+          "Leve ao forno por mais cerca de 10 minutos para gratinar."
+        ]
+      }
+    }
+  },
+  {
+    "id": 51,
+    "source": "https://www.facebook.com/reel/1340955254463120",
+    "translations": {
+      "en": {
+        "title": "Bolo de Bolacha",
+        "description": "A classic no-bake Portuguese coffee biscuit cake with Maria biscuits, whipped cream, and dulce de leche filling.",
+        "tags": ["dessert", "no-bake", "portuguese", "cake", "summer"],
+        "servings": "",
+        "prepTime": "25 min + 4 hrs chilling",
+        "nutrition": null,
+        "ingredients": [
+          "400 g heavy cream (36% fat)",
+          "400 g cooked condensed milk (dulce de leche)",
+          "2 packets Maria biscuits",
+          "300 ml strong brewed coffee, cooled",
+          "3 tbsp crushed Maria biscuits, for topping"
+        ],
+        "instructions": [
+          "Whip the cream until soft-medium peaks form.",
+          "Add the dulce de leche and gently mix until smooth.",
+          "Brew the coffee and let it cool completely.",
+          "Quickly dip each biscuit in the coffee, just enough to soak without falling apart.",
+          "Build layers of soaked biscuits and cream in a dish, aiming for about 6 layers and finishing with cream.",
+          "Sprinkle the crushed biscuits over the top.",
+          "Refrigerate for at least 4 hours, ideally overnight, before serving."
+        ]
+      },
+      "pt": {
+        "title": "Bolo de Bolacha",
+        "description": "A sobremesa portuguesa sem forno mais fácil: camadas de bolacha Maria embebida em café e creme de leite condensado cozido.",
+        "tags": ["sobremesa", "sem-forno", "português", "bolo", "verão"],
+        "servings": "",
+        "prepTime": "25 min + 4 h no frio",
+        "nutrition": null,
+        "ingredients": [
+          "400 g de natas (36% de gordura)",
+          "1 lata de leite condensado cozido (400 g)",
+          "2 pacotes de bolacha Maria",
+          "200 ml de café forte, arrefecido",
+          "3 colheres de sopa de bolacha triturada, para polvilhar"
+        ],
+        "instructions": [
+          "Bata as natas até formarem picos suaves.",
+          "Junte o leite condensado cozido e envolva bem até ficar homogéneo.",
+          "Prepare o café e deixe arrefecer completamente.",
+          "Passe rapidamente cada bolacha pelo café, apenas o suficiente para embeber sem desfazer.",
+          "Monte em camadas num tabuleiro com bolacha embebida e creme, repetindo até cerca de 6 camadas e terminando com creme.",
+          "Polvilhe com a bolacha triturada por cima.",
+          "Leve ao frigorífico por pelo menos 4 horas, idealmente de um dia para o outro."
+        ]
+      }
+    }
+  },
+  {
+    "id": 52,
+    "source": "https://www.facebook.com/reel/2126516847931225",
+    "translations": {
+      "en": {
+        "title": "Simple Chocolate Cookies",
+        "description": "A simple chocolate cookie dough made with pantry staples, chilled, cut into shapes, and baked until lightly golden.",
+        "tags": ["dessert", "cookies", "chocolate", "baked", "kids"],
+        "servings": "",
+        "prepTime": "45 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 egg",
+          "205 g all-purpose flour",
+          "76 g sugar of choice",
+          "50 g 50% cocoa powder",
+          "70 g butter",
+          "2 g baking powder",
+          "1 tsp vanilla extract (5 ml)"
+        ],
+        "instructions": [
+          "In a bowl, mix the egg, sugar, and butter until creamy.",
+          "Add the cocoa powder, vanilla extract, and baking powder and mix well.",
+          "Add the flour and mix with your hands until the dough comes together.",
+          "Chill the dough for about 15 minutes.",
+          "Roll out the dough and cut into shapes with cookie cutters.",
+          "Chill the shaped cookies for another 15 minutes.",
+          "Bake in a preheated oven at 180°C (356°F) for 10-15 minutes, until lightly golden."
+        ]
+      },
+      "pt": {
+        "title": "Bolachinhas Simples de Chocolate",
+        "description": "Bolachinhas de chocolate com poucos ingredientes, massa fácil de trabalhar e perfeitas para preparar para a semana.",
+        "tags": ["sobremesa", "bolachas", "chocolate", "assado", "crianças"],
+        "servings": "",
+        "prepTime": "45 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 ovo",
+          "205 g de farinha de trigo",
+          "76 g de açúcar à escolha",
+          "50 g de chocolate em pó 50%",
+          "70 g de manteiga",
+          "2 g de fermento",
+          "1 colher de chá de essência de baunilha (5 ml)"
+        ],
+        "instructions": [
+          "Numa tigela, misture o ovo, o açúcar e a manteiga até formar um creme.",
+          "Acrescente o chocolate, a essência de baunilha e o fermento, misturando bem.",
+          "Adicione a farinha e misture com as mãos até a massa ganhar ponto.",
+          "Leve a massa ao frigorífico por cerca de 15 minutos.",
+          "Abra a massa e faça os cortes com cortadores.",
+          "Depois de modeladas, leve as bolachas ao frigorífico por mais 15 minutos.",
+          "Asse em forno pré-aquecido a 180°C por 10 a 15 minutos, até dourarem levemente."
+        ]
+      }
+    }
+  },
+  {
+    "id": 53,
+    "source": "https://www.facebook.com/reel/2035850013804592",
+    "translations": {
+      "en": {
+        "title": "Coconut Cinnamon Toast Crunch Cereal",
+        "description": "A homemade crunchy cereal with white whole wheat flour, coconut sugar, cinnamon, and a sweet cinnamon topping.",
+        "tags": ["breakfast", "vegan", "cereal", "baked", "snack"],
+        "servings": "",
+        "prepTime": "40 min",
+        "nutrition": null,
+        "ingredients": [
+          "2 cups organic white whole-wheat flour (or regular flour)",
+          "1/4 cup coconut sugar",
+          "Pinch of salt",
+          "1/2 tsp ground cinnamon",
+          "1/2 cup cold vegan butter",
+          "1 tbsp maple syrup",
+          "1/4 cup cold oat milk",
+          "--- Topping ---",
+          "3 tbsp granulated coconut sugar",
+          "1 tsp ground cinnamon"
+        ],
+        "instructions": [
+          "Whisk together the flour, coconut sugar, salt, and cinnamon.",
+          "Cut in the cold vegan butter and maple syrup with your hands until the mixture becomes crumbly.",
+          "Gradually add the cold oat milk, 1 tablespoon at a time, until a smooth dough ball forms.",
+          "Roll the dough as thin as possible between two sheets of parchment paper.",
+          "Cut into small squares with a pizza cutter.",
+          "Bake at 350°F (175°C) for 20-25 minutes until golden and crispy.",
+          "Toss the warm cereal squares in the cinnamon-sugar topping and let cool before serving."
+        ]
+      },
+      "pt": {
+        "title": "Cereal Crocante de Coco e Canela",
+        "description": "Um cereal caseiro crocante com farinha integral branca, açúcar de coco, canela e cobertura doce de canela.",
+        "tags": ["pequeno-almoço", "vegan", "cereal", "assado", "lanche"],
+        "servings": "",
+        "prepTime": "40 min",
+        "nutrition": null,
+        "ingredients": [
+          "2 chávenas de farinha integral branca (ou farinha normal)",
+          "1/4 chávena de açúcar de coco",
+          "Pitadas de sal",
+          "1/2 colher de chá de canela em pó",
+          "1/2 chávena de manteiga vegan fria",
+          "1 colher de sopa de xarope de ácer",
+          "1/4 chávena de bebida de aveia fria",
+          "--- Cobertura ---",
+          "3 colheres de sopa de açúcar de coco granulado",
+          "1 colher de chá de canela em pó"
+        ],
+        "instructions": [
+          "Misture a farinha, o açúcar de coco, o sal e a canela.",
+          "Incorpore a manteiga vegan fria e o xarope de ácer com as mãos até formar uma farofa.",
+          "Adicione gradualmente a bebida de aveia fria, 1 colher de sopa de cada vez, até formar uma massa lisa.",
+          "Estenda a massa o mais fino possível entre duas folhas de papel vegetal.",
+          "Corte em pequenos quadrados com um cortador de pizza.",
+          "Asse a 175°C por 20-25 minutos até ficar dourado e crocante.",
+          "Envolva os quadradinhos ainda mornos na mistura de açúcar e canela e deixe arrefecer antes de servir."
+        ]
+      }
+    }
+  },
+  {
+    "id": 54,
+    "source": "https://www.facebook.com/reel/2070257350196579",
+    "translations": {
+      "en": {
+        "title": "White Cheddar Cheese Crackers",
+        "description": "Homemade white cheddar crackers baked until deeply golden and crisp, inspired by classic cheese crackers.",
+        "tags": ["snack", "cheese", "baked", "crackers"],
+        "servings": "150-200 crackers",
+        "prepTime": "40 min",
+        "nutrition": null,
+        "ingredients": [
+          "8 oz extra sharp white cheddar cheese, shredded",
+          "1 cup all-purpose flour",
+          "1/2 tsp salt, plus more for topping",
+          "1/4 cup unsalted butter, cubed",
+          "2 tbsp cold whole milk"
+        ],
+        "instructions": [
+          "Preheat the oven to 325°F (165°C) and line 2 baking sheets with parchment paper.",
+          "Pulse the cheese, flour, and salt in a food processor several times.",
+          "Add the butter and pulse again until the mixture looks crumbly.",
+          "Add the milk and pulse until the dough holds together when pressed.",
+          "Transfer to a lightly floured surface and roll into a large thin rectangle, even thinner than 1/8 inch if possible.",
+          "Cut into 1-inch squares and poke a hole through each cracker with the flat end of a skewer.",
+          "Transfer to the trays and sprinkle with more salt.",
+          "Bake for 17-20 minutes until deep golden brown on the bottom.",
+          "Cool completely before serving so they crisp up fully."
+        ]
+      },
+      "pt": {
+        "title": "Crackers de Cheddar Branco",
+        "description": "Crackers caseiros de cheddar branco, assados até ficarem bem dourados e crocantes, inspirados nos clássicos snacks de queijo.",
+        "tags": ["petisco", "queijo", "assado", "crackers"],
+        "servings": "150-200 crackers",
+        "prepTime": "40 min",
+        "nutrition": null,
+        "ingredients": [
+          "225 g de cheddar branco extra curado, ralado",
+          "1 chávena de farinha de trigo",
+          "1/2 colher de chá de sal, mais extra para finalizar",
+          "1/4 chávena de manteiga sem sal, em cubos",
+          "2 colheres de sopa de leite gordo frio"
+        ],
+        "instructions": [
+          "Pré-aqueça o forno a 165°C e forre 2 tabuleiros com papel vegetal.",
+          "Triture no processador o queijo, a farinha e o sal algumas vezes.",
+          "Junte a manteiga e pulse até a mistura ficar areada.",
+          "Adicione o leite e pulse até a massa unir quando apertada com os dedos.",
+          "Transfira para uma superfície enfarinhada e estenda num grande retângulo bem fino, mais fino do que 3 mm se possível.",
+          "Corte em quadrados de cerca de 2,5 cm e faça um furo em cada cracker com a ponta lisa de um espeto.",
+          "Passe para os tabuleiros e polvilhe com mais sal.",
+          "Asse por 17-20 minutos até ficarem bem dourados por baixo.",
+          "Deixe arrefecer completamente antes de servir para ficarem bem crocantes."
+        ]
+      }
+    }
+  },
+  {
+    "id": 55,
+    "source": "https://www.facebook.com/reel/1057706826717118",
+    "translations": {
+      "en": {
+        "title": "Two-Ingredient Low-GI Pancakes",
+        "description": "Quick pancakes made with eggs and almond butter, designed for a low glycemic impact and a protein-rich breakfast.",
+        "tags": ["breakfast", "high-protein", "low-carb", "quick", "gluten-free"],
+        "servings": "1 batch",
+        "prepTime": "10 min",
+        "nutrition": {
+          "calories": 340,
+          "protein": "19g",
+          "fat": "28g",
+          "carbs": "7g"
+        },
+        "ingredients": [
+          "2 large eggs",
+          "2 tbsp natural almond butter",
+          "Avocado oil spray for the pan",
+          "Sugar-free maple syrup, for serving"
+        ],
+        "instructions": [
+          "Blend the eggs and almond butter until completely smooth and creamy.",
+          "Heat a nonstick or stainless steel skillet over medium heat.",
+          "Lightly coat the pan with avocado oil spray.",
+          "Pour the batter into 3- to 4-inch circles to make small pancakes.",
+          "Cook until the bottoms are golden and the edges begin to set.",
+          "Flip carefully and cook until the second side is golden brown.",
+          "Serve warm with sugar-free maple syrup."
+        ]
+      },
+      "pt": {
+        "title": "Panquecas Low-GI com 2 Ingredientes",
+        "description": "Panquecas rápidas feitas com ovos e manteiga de amêndoa, pensadas para baixo impacto glicémico e um pequeno-almoço rico em proteína.",
+        "tags": ["pequeno-almoço", "proteína-alta", "low-carb", "rápido", "sem-glúten"],
+        "servings": "1 dose",
+        "prepTime": "10 min",
+        "nutrition": {
+          "calories": 340,
+          "protein": "19g",
+          "fat": "28g",
+          "carbs": "7g"
+        },
+        "ingredients": [
+          "2 ovos grandes",
+          "2 colheres de sopa de manteiga de amêndoa natural",
+          "Spray de óleo de abacate para a frigideira",
+          "Xarope de ácer sem açúcar, para servir"
+        ],
+        "instructions": [
+          "Bata os ovos e a manteiga de amêndoa até ficar completamente liso e cremoso.",
+          "Aqueça uma frigideira antiaderente ou de inox em lume médio.",
+          "Unte levemente com spray de óleo de abacate.",
+          "Deite a massa em pequenos círculos de 7 a 10 cm para formar panquecas.",
+          "Cozinhe até a base dourar e as bordas começarem a firmar.",
+          "Vire com cuidado e cozinhe até o outro lado ficar dourado.",
+          "Sirva quente com xarope de ácer sem açúcar."
+        ]
+      }
+    }
+  },
+  {
+    "id": 56,
+    "source": "https://www.facebook.com/reel/2117530129114626",
+    "translations": {
+      "en": {
+        "title": "Chicken Nuggets",
+        "description": "Homemade chicken nuggets made from blended chicken breast, shaped, frozen, battered, and fried until golden.",
+        "tags": ["main-course", "snack", "chicken", "fried", "high-protein"],
+        "servings": "",
+        "prepTime": "30 min + 2 hrs freezing",
+        "nutrition": null,
+        "ingredients": [
+          "--- Chicken Mixture ---",
+          "400 g chicken breast",
+          "1 egg",
+          "1 tsp salt",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "Black pepper to taste",
+          "--- Dry Coating ---",
+          "3 tbsp flour",
+          "--- Wet Batter ---",
+          "4 tbsp flour",
+          "1 tsp paprika",
+          "1 tsp cornstarch",
+          "Black pepper",
+          "1 tsp baking powder",
+          "Salt to taste",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "250 ml sparkling water",
+          "Oil for frying"
+        ],
+        "instructions": [
+          "Cut the chicken breast into pieces and blend it with the egg and seasonings until it becomes a smooth paste.",
+          "Line a tray with baking paper and shape the mixture into nugget forms, wetting your hands lightly if needed.",
+          "Freeze for about 2 hours until firm.",
+          "Prepare one bowl with the dry flour coating and another with the wet batter ingredients mixed until smooth.",
+          "Heat oil in a pan.",
+          "Coat each nugget in the dry flour, then dip it into the wet batter.",
+          "Fry until golden brown or until the nuggets float to the surface.",
+          "Drain briefly and serve hot."
+        ]
+      },
+      "pt": {
+        "title": "Nuggets de Frango",
+        "description": "Nuggets caseiros feitos com peito de frango triturado, moldados, congelados, passados em polme e fritos até dourar.",
+        "tags": ["prato-principal", "lanche", "frango", "frito", "proteína-alta"],
+        "servings": "",
+        "prepTime": "30 min + 2 h de congelação",
+        "nutrition": null,
+        "ingredients": [
+          "--- Mistura de Frango ---",
+          "400 g de peito de frango",
+          "1 ovo",
+          "1 colher de chá de sal",
+          "1 colher de chá de alho em pó",
+          "1 colher de chá de cebola em pó",
+          "Pimenta preta a gosto",
+          "--- Cobertura Seca ---",
+          "3 colheres de sopa de farinha",
+          "--- Polme ---",
+          "4 colheres de sopa de farinha",
+          "1 colher de chá de paprika",
+          "1 colher de chá de amido de milho",
+          "Pimenta preta",
+          "1 colher de chá de fermento em pó",
+          "Sal a gosto",
+          "1 colher de chá de alho em pó",
+          "1 colher de chá de cebola em pó",
+          "250 ml de água com gás",
+          "Óleo para fritar"
+        ],
+        "instructions": [
+          "Corte o peito de frango em pedaços e bata no liquidificador com o ovo e os temperos até virar uma pasta lisa.",
+          "Forre um tabuleiro com papel vegetal e molde a mistura em formato de nuggets, humedecendo ligeiramente as mãos se necessário.",
+          "Leve ao congelador por cerca de 2 horas até firmarem.",
+          "Prepare uma tigela com a farinha da cobertura seca e outra com os ingredientes do polme bem misturados.",
+          "Aqueça o óleo numa frigideira ou panela.",
+          "Passe cada nugget primeiro na farinha e depois no polme.",
+          "Frite até dourar ou até os nuggets subirem à superfície.",
+          "Escorra e sirva quente."
+        ]
+      }
+    }
+  },
+  {
+    "id": 57,
+    "source": "https://www.facebook.com/reel/1516368483562537",
+    "translations": {
+      "en": {
+        "title": "Crispy Chicken Nuggets",
+        "description": "Extra crispy chicken nuggets made with a seasoned minced chicken base, dry coating, and wet batter for a crunchy finish.",
+        "tags": ["main-course", "snack", "chicken", "fried", "high-protein"],
+        "servings": "",
+        "prepTime": "40 min + freezing",
+        "nutrition": null,
+        "ingredients": [
+          "--- Chicken Mixture ---",
+          "1 lb (450 g) minced chicken",
+          "1 tsp salt",
+          "1/2 tsp black pepper",
+          "1/2 tsp white pepper",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "2 tbsp cornstarch",
+          "1 egg",
+          "--- Wet Batter ---",
+          "1 cup all-purpose flour",
+          "1/2 cup cornstarch",
+          "1 tsp salt",
+          "1/2 tsp black pepper",
+          "1 tsp paprika or chili powder",
+          "1 tsp garlic powder",
+          "1 to 1 1/4 cups cold water",
+          "--- Dry Coating ---",
+          "1 cup all-purpose flour",
+          "1/2 cup cornstarch",
+          "Oil for frying"
+        ],
+        "instructions": [
+          "Mix the minced chicken with salt, black pepper, white pepper, garlic powder, onion powder, cornstarch, and egg until smooth, sticky, and well combined.",
+          "Shape into small thin nugget shapes and place on a tray.",
+          "Freeze for a few hours, or until firm.",
+          "Whisk together the wet batter ingredients, adding the cold water gradually until smooth and slightly drippy.",
+          "In another bowl, mix the flour and cornstarch for the dry coating.",
+          "Lightly oil your hands. Coat each nugget in the dry mixture, then dip it into the wet batter.",
+          "Heat oil to 350°F (175°C).",
+          "Fry in batches for 4-5 minutes, turning occasionally, until golden brown and cooked through.",
+          "Drain on a rack or paper towels and rest 1-2 minutes before serving."
+        ]
+      },
+      "pt": {
+        "title": "Nuggets Crocantes de Frango",
+        "description": "Nuggets de frango extra crocantes com base de frango picado temperado, cobertura seca e polme para um acabamento estaladiço.",
+        "tags": ["prato-principal", "lanche", "frango", "frito", "proteína-alta"],
+        "servings": "",
+        "prepTime": "40 min + congelação",
+        "nutrition": null,
+        "ingredients": [
+          "--- Mistura de Frango ---",
+          "450 g de frango picado",
+          "1 colher de chá de sal",
+          "1/2 colher de chá de pimenta preta",
+          "1/2 colher de chá de pimenta branca",
+          "1 colher de chá de alho em pó",
+          "1 colher de chá de cebola em pó",
+          "2 colheres de sopa de amido de milho",
+          "1 ovo",
+          "--- Polme ---",
+          "1 chávena de farinha de trigo",
+          "1/2 chávena de amido de milho",
+          "1 colher de chá de sal",
+          "1/2 colher de chá de pimenta preta",
+          "1 colher de chá de paprika ou malagueta em pó",
+          "1 colher de chá de alho em pó",
+          "1 a 1 1/4 chávena de água fria",
+          "--- Cobertura Seca ---",
+          "1 chávena de farinha de trigo",
+          "1/2 chávena de amido de milho",
+          "Óleo para fritar"
+        ],
+        "instructions": [
+          "Misture o frango picado com o sal, a pimenta preta, a pimenta branca, o alho em pó, a cebola em pó, o amido de milho e o ovo até ficar liso, pegajoso e bem ligado.",
+          "Molde pequenos nuggets finos e coloque-os num tabuleiro.",
+          "Leve ao congelador por algumas horas, até firmarem.",
+          "Misture os ingredientes do polme, adicionando a água fria aos poucos até obter uma massa lisa e fluida.",
+          "Noutra tigela, misture a farinha e o amido de milho da cobertura seca.",
+          "Unte ligeiramente as mãos. Passe cada nugget pela mistura seca e depois pelo polme.",
+          "Aqueça o óleo a 175°C.",
+          "Frite em lotes por 4-5 minutos, virando ocasionalmente, até dourarem e cozinharem por completo.",
+          "Escorra numa grelha ou papel absorvente e deixe repousar 1-2 minutos antes de servir."
+        ]
+      }
+    }
   }
 ]
