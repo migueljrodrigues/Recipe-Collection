@@ -7,8 +7,10 @@ A curated collection of 57 sweet and savory recipes — browse, search, and filt
 ## Features
 
 - **Full-text search** — search across recipe names, ingredients, instructions, and tags (accent-insensitive)
-- **Category & diet filters** — filter by dessert, main course, snack, high-protein, low-carb, vegan, etc.
+- **Ingredient filter** — narrow recipes by ingredients you already have using comma-separated terms
+- **Category, diet & status filters** — filter by dessert, main course, snack, high-protein, low-carb, vegan, favorites, and made recipes
 - **Sorting** — sort by name, calories, protein, or prep time
+- **Favorite & made tracking** — mark recipes as favorited or already made, with state saved locally in your browser
 - **Detailed recipe modal** — view ingredients, step-by-step instructions, and nutrition info
 - **Responsive design** — works on desktop, tablet, and mobile
 - **Keyboard shortcuts** — press `/` to focus search, `Esc` to close modals

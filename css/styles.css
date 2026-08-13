@@ -130,6 +130,28 @@ body {
 .filter-group { display: flex; flex-direction: column; gap: .4rem; }
 .filter-group label { font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--clr-text-secondary); }
 
+.ingredient-filter-group {
+  min-width: min(320px, 100%);
+  flex: 1 1 320px;
+}
+
+.ingredient-input {
+  width: 100%;
+  padding: .55rem .8rem;
+  border: 1.5px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: .9rem;
+  background: var(--clr-surface);
+  color: var(--clr-text);
+}
+
+.ingredient-input:focus {
+  outline: none;
+  border-color: var(--clr-primary-light);
+  box-shadow: 0 0 0 3px rgba(82, 183, 136, .15);
+}
+
 .tag-filters { display: flex; flex-wrap: wrap; gap: .35rem; }
 
 .tag-btn {
@@ -250,6 +272,13 @@ select {
   margin-bottom: .5rem;
 }
 
+.card-header-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: .45rem;
+}
+
 .card-title {
   font-family: 'Playfair Display', serif;
   font-size: 1.15rem;
@@ -295,6 +324,30 @@ select {
   display: inline-flex;
   align-items: center;
   gap: .25rem;
+}
+
+.card-status-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-bottom: .75rem;
+}
+
+.card-status {
+  border-radius: 999px;
+  padding: .2rem .55rem;
+  font-size: .7rem;
+  font-weight: 600;
+}
+
+.card-status.favorite {
+  background: #fff3cd;
+  color: #8a6700;
+}
+
+.card-status.made {
+  background: #d8f3dc;
+  color: #1f6f43;
 }
 
 .card-tags {
@@ -402,6 +455,53 @@ select {
   color: var(--clr-text-secondary);
   margin-bottom: 1.25rem;
   line-height: 1.6;
+}
+
+.recipe-state-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1rem;
+}
+
+.modal-state-actions {
+  margin-bottom: 1.25rem;
+}
+
+.state-btn {
+  border: 1.5px solid var(--clr-border);
+  background: var(--clr-surface);
+  color: var(--clr-text-secondary);
+  border-radius: 999px;
+  padding: .45rem .85rem;
+  font-size: .8rem;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.state-btn.compact {
+  padding: .2rem .45rem;
+  min-width: 2rem;
+  line-height: 1.1;
+}
+
+.state-btn:hover {
+  border-color: var(--clr-primary-light);
+  color: var(--clr-primary);
+}
+
+.state-btn.active.favorite {
+  background: #fff3cd;
+  border-color: #f4d35e;
+  color: #8a6700;
+}
+
+.state-btn.active.made {
+  background: #d8f3dc;
+  border-color: #95d5b2;
+  color: #1f6f43;
 }
 
 .modal-meta {

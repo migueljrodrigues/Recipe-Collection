@@ -9,6 +9,12 @@
       searchPlaceholder: 'Search recipes, ingredients, tags...',
       categoryLabel: 'Category',
       dietLabel: 'Diet',
+      ingredientFilterLabel: 'Ingredients',
+      ingredientPlaceholder: 'Filter by ingredients you have... e.g. egg, cheese',
+      statusLabel: 'Status',
+      favoritesOnly: 'Favorites',
+      madeOnly: 'Made',
+      ingredientChip: 'Ingredients',
       sortLabel: 'Sort by',
       sortNameAsc: 'Name (A → Z)',
       sortNameDesc: 'Name (Z → A)',
@@ -35,6 +41,10 @@
       ingredients: '📋 Ingredients',
       instructions: '👨‍🍳 Instructions',
       viewSource: '🔗 View original source',
+      favorite: 'Favorite',
+      unfavorite: 'Favorited',
+      markMade: 'Mark as made',
+      markUnmade: 'Made',
     },
     pt: {
       siteTitle: '🍽️ Coleção de Receitas',
@@ -42,6 +52,12 @@
       searchPlaceholder: 'Pesquisar receitas, ingredientes, tags...',
       categoryLabel: 'Categoria',
       dietLabel: 'Dieta',
+      ingredientFilterLabel: 'Ingredientes',
+      ingredientPlaceholder: 'Filtrar pelos ingredientes que tens... ex.: ovo, queijo',
+      statusLabel: 'Estado',
+      favoritesOnly: 'Favoritas',
+      madeOnly: 'Feitas',
+      ingredientChip: 'Ingredientes',
       sortLabel: 'Ordenar por',
       sortNameAsc: 'Nome (A → Z)',
       sortNameDesc: 'Nome (Z → A)',
@@ -68,6 +84,10 @@
       ingredients: '📋 Ingredientes',
       instructions: '👨‍🍳 Preparação',
       viewSource: '🔗 Ver receita original',
+      favorite: 'Favoritar',
+      unfavorite: 'Favorita',
+      markMade: 'Marcar como feita',
+      markUnmade: 'Feita',
     }
   };
 
@@ -97,6 +117,26 @@
   };
 
   let currentLang = localStorage.getItem('recipe-lang') || 'en';
+  const STORAGE_KEYS = {
+    favorites: 'recipe-favorites',
+    made: 'recipe-made',
+  };
+
+  function loadStoredIds(key) {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(key) || '[]');
+      return Array.isArray(parsed) ? parsed.map(String) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function persistStoredIds(key, values) {
+    localStorage.setItem(key, JSON.stringify([...values]));
+  }
+
+  const favoriteRecipeIds = new Set(loadStoredIds(STORAGE_KEYS.favorites));
+  const madeRecipeIds = new Set(loadStoredIds(STORAGE_KEYS.made));
 
   // --- Auto-migrate existing recipes in-memory to new `translations` structure ---
   if (typeof recipes !== 'undefined' && Array.isArray(recipes)) {
@@ -208,6 +248,37 @@
   function getRecipeNutrition(recipe) {
     const tr = getTranslation(recipe, currentLang);
     return tr.nutrition || recipe.nutrition || null;
+  }
+
+  function getRecipeId(recipe) {
+    return String(recipe.id);
+  }
+
+  function isFavorite(recipe) {
+    return favoriteRecipeIds.has(getRecipeId(recipe));
+  }
+
+  function isMade(recipe) {
+    return madeRecipeIds.has(getRecipeId(recipe));
+  }
+
+  function toggleRecipeState(recipe, stateType) {
+    const key = stateType === 'favorite' ? STORAGE_KEYS.favorites : STORAGE_KEYS.made;
+    const stateSet = stateType === 'favorite' ? favoriteRecipeIds : madeRecipeIds;
+    const recipeId = getRecipeId(recipe);
+
+    if (stateSet.has(recipeId)) {
+      stateSet.delete(recipeId);
+    } else {
+      stateSet.add(recipeId);
+    }
+
+    persistStoredIds(key, stateSet);
+    render();
+
+    if (currentModalRecipe && getRecipeId(currentModalRecipe) === recipeId) {
+      renderModalContent(currentModalRecipe);
+    }
   }
 
   // ── Emoji map for tags ──
@@ -372,17 +443,22 @@
   // ── State ──
   let activeCategories = new Set();
   let activeDiets = new Set();
+  let activeStatuses = new Set();
   let searchQuery = '';
+  let ingredientQuery = '';
   let currentModalRecipe = null;
   let modalMultiplier = 1;
   let modalUnitSystem = 'original'; // 'original', 'metric', 'imperial'
 
   // ── DOM refs ──
   const searchInput = document.getElementById('searchInput');
+  const ingredientInput = document.getElementById('ingredientInput');
   const clearBtn = document.getElementById('clearSearch');
   const searchStats = document.getElementById('searchStats');
   const categoryContainer = document.getElementById('categoryFilters');
   const dietContainer = document.getElementById('dietFilters');
+  const favoritesFilterBtn = document.getElementById('favoritesFilterBtn');
+  const madeFilterBtn = document.getElementById('madeFilterBtn');
   const sortSelect = document.getElementById('sortSelect');
   const resetBtn = document.getElementById('resetFilters');
   const recipesGrid = document.getElementById('recipesGrid');
@@ -428,6 +504,17 @@
     render();
   }
 
+  function toggleStatusFilter(status, btn) {
+    if (activeStatuses.has(status)) {
+      activeStatuses.delete(status);
+      btn.classList.remove('active');
+    } else {
+      activeStatuses.add(status);
+      btn.classList.add('active');
+    }
+    render();
+  }
+
   // ── Search ──
   function normalizeText(str) {
     return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -446,6 +533,31 @@
       ...(trEn.instructions || []), ...(trPt.instructions || []),
     ];
     return fields.some(f => normalizeText(String(f)).includes(norm));
+  }
+
+  function getIngredientTerms(query) {
+    return query
+      .split(',')
+      .map(term => normalizeText(term.trim()))
+      .filter(Boolean);
+  }
+
+  function matchesIngredientFilter(recipe, query) {
+    const terms = getIngredientTerms(query);
+    if (terms.length === 0) return true;
+
+    const ingredientFields = [
+      ...(getTranslation(recipe, 'en').ingredients || []),
+      ...(getTranslation(recipe, 'pt').ingredients || []),
+    ].map(value => normalizeText(String(value)));
+
+    return terms.every(term => ingredientFields.some(ingredient => ingredient.includes(term)));
+  }
+
+  function matchesStatusFilters(recipe) {
+    if (activeStatuses.has('favorite') && !isFavorite(recipe)) return false;
+    if (activeStatuses.has('made') && !isMade(recipe)) return false;
+    return true;
   }
 
   function highlightText(text, query) {
@@ -470,6 +582,8 @@
   function getFilteredRecipes() {
     let filtered = recipes.filter(r => {
       if (!matchesSearch(r, searchQuery)) return false;
+      if (!matchesIngredientFilter(r, ingredientQuery)) return false;
+      if (!matchesStatusFilters(r)) return false;
       // check tags across translations
       const allTags = new Set([...(getTranslation(r, 'en').tags || []), ...(getTranslation(r, 'pt').tags || [])]);
       if (activeCategories.size > 0 && ![...allTags].some(t => activeCategories.has(t))) return false;
@@ -517,7 +631,7 @@
       console.info('app.js render: recipes=', (window.recipes||recipes||[]).length, 'filtered=', filtered.length, 'lang=', currentLang);
 
     // Stats
-    if (searchQuery || activeCategories.size || activeDiets.size) {
+    if (searchQuery || ingredientQuery || activeCategories.size || activeDiets.size || activeStatuses.size) {
       searchStats.textContent = `${filtered.length} ${t('ofWord')} ${recipes.length} ${t('recipesCount')}`;
     } else {
       searchStats.textContent = `${recipes.length} ${t('recipesCount')}`;
@@ -528,8 +642,24 @@
     [...activeCategories, ...activeDiets].forEach(tag => {
       const chip = document.createElement('span');
       chip.className = 'active-tag';
-      chip.innerHTML = `${escapeHTML(formatTag(tag))} <button data-tag="${escapeHTML(tag)}">&times;</button>`;
-      chip.querySelector('button').addEventListener('click', () => removeFilter(tag));
+      chip.innerHTML = `${escapeHTML(formatTag(tag))} <button data-kind="tag" data-tag="${escapeHTML(tag)}">&times;</button>`;
+      chip.querySelector('button').addEventListener('click', () => removeFilter('tag', tag));
+      activeFiltersEl.appendChild(chip);
+    });
+
+    if (ingredientQuery) {
+      const chip = document.createElement('span');
+      chip.className = 'active-tag';
+      chip.innerHTML = `${escapeHTML(t('ingredientChip'))}: ${escapeHTML(ingredientQuery)} <button data-kind="ingredient">&times;</button>`;
+      chip.querySelector('button').addEventListener('click', () => removeFilter('ingredient'));
+      activeFiltersEl.appendChild(chip);
+    }
+
+    activeStatuses.forEach(status => {
+      const chip = document.createElement('span');
+      chip.className = 'active-tag';
+      chip.innerHTML = `${escapeHTML(status === 'favorite' ? t('favoritesOnly') : t('madeOnly'))} <button data-kind="status" data-status="${escapeHTML(status)}">&times;</button>`;
+      chip.querySelector('button').addEventListener('click', () => removeFilter('status', status));
       activeFiltersEl.appendChild(chip);
     });
 
@@ -551,6 +681,8 @@
 
       const primaryTitle = getRecipeDisplayTitle(recipe);
       const subtitle = getRecipeSubtitle(recipe);
+      const favorited = isFavorite(recipe);
+      const made = isMade(recipe);
       const metaParts = [];
       const prep = getRecipePrepTime(recipe);
       const serv = getRecipeServings(recipe);
@@ -566,16 +698,30 @@
             <div class="card-title">${highlightText(primaryTitle, searchQuery)}</div>
             ${subtitle ? `<div class="card-title-en">${highlightText(subtitle, searchQuery)}</div>` : ''}
           </div>
-          <span class="card-emoji">${getCardEmoji(recipe)}</span>
+          <div class="card-header-side">
+            <div class="card-state-actions">
+              <button type="button" class="state-btn compact${favorited ? ' active favorite' : ''}" data-state="favorite" aria-label="${escapeHTML(favorited ? t('unfavorite') : t('favorite'))}">${favorited ? '★' : '☆'}</button>
+              <button type="button" class="state-btn compact${made ? ' active made' : ''}" data-state="made" aria-label="${escapeHTML(made ? t('markUnmade') : t('markMade'))}">✓</button>
+            </div>
+            <span class="card-emoji">${getCardEmoji(recipe)}</span>
+          </div>
         </div>
         <p class="card-description">${highlightText(getRecipeDescription(recipe), searchQuery)}</p>
         ${metaParts.length ? `<div class="card-meta">${metaParts.join('')}</div>` : ''}
+        ${(favorited || made) ? `<div class="card-status-list">${favorited ? `<span class="card-status favorite">${escapeHTML(t('favoritesOnly'))}</span>` : ''}${made ? `<span class="card-status made">${escapeHTML(t('madeOnly'))}</span>` : ''}</div>` : ''}
         <div class="card-tags">
           ${getRecipeTags(recipe).map(t => {
             const isMatch = searchQuery && normalizeText(t).includes(normalizeText(searchQuery));
             return `<span class="card-tag${isMatch ? ' highlight' : ''}">${tagEmoji[t] || ''} ${escapeHTML(formatTag(t))}</span>`;
           }).join('')}
         </div>`;
+
+      card.querySelectorAll('.state-btn').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          toggleRecipeState(recipe, btn.dataset.state);
+        });
+      });
 
       card.addEventListener('click', () => openModal(recipe));
       card.addEventListener('keydown', e => { if (e.key === 'Enter') openModal(recipe); });
@@ -587,10 +733,18 @@
     }
   }
 
-  function removeFilter(tag) {
-    activeCategories.delete(tag);
-    activeDiets.delete(tag);
-    document.querySelectorAll(`.tag-btn[data-tag="${tag}"]`).forEach(btn => btn.classList.remove('active'));
+  function removeFilter(kind, value) {
+    if (kind === 'tag') {
+      activeCategories.delete(value);
+      activeDiets.delete(value);
+      document.querySelectorAll(`.tag-btn[data-tag="${value}"]`).forEach(btn => btn.classList.remove('active'));
+    } else if (kind === 'ingredient') {
+      ingredientQuery = '';
+      ingredientInput.value = '';
+    } else if (kind === 'status') {
+      activeStatuses.delete(value);
+      document.querySelectorAll(`.tag-btn[data-status="${value}"]`).forEach(btn => btn.classList.remove('active'));
+    }
     render();
   }
 
@@ -598,6 +752,8 @@
   function renderModalContent(recipe) {
     const primaryTitle = getRecipeDisplayTitle(recipe);
     const subtitle = getRecipeSubtitle(recipe);
+    const favorited = isFavorite(recipe);
+    const made = isMade(recipe);
 
     // Meta items
     const metaItems = [];
@@ -639,6 +795,11 @@
       <div class="modal-title">${escapeHTML(primaryTitle)}</div>
       ${subtitle ? `<div class="modal-title-en">${escapeHTML(subtitle)}</div>` : ''}
       <p class="modal-description">${escapeHTML(getRecipeDescription(recipe))}</p>
+
+      <div class="recipe-state-actions modal-state-actions">
+        <button type="button" class="state-btn${favorited ? ' active favorite' : ''}" data-state="favorite">${favorited ? '★' : '☆'} ${escapeHTML(favorited ? t('unfavorite') : t('favorite'))}</button>
+        <button type="button" class="state-btn${made ? ' active made' : ''}" data-state="made">✓ ${escapeHTML(made ? t('markUnmade') : t('markMade'))}</button>
+      </div>
 
       ${metaItems.length ? `
         <div class="modal-meta">
@@ -694,6 +855,11 @@
         renderModalContent(recipe);
       });
     });
+    modalBody.querySelectorAll('.state-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        toggleRecipeState(recipe, btn.dataset.state);
+      });
+    });
   }
 
   function openModal(recipe) {
@@ -718,6 +884,11 @@
     render();
   });
 
+  ingredientInput.addEventListener('input', () => {
+    ingredientQuery = ingredientInput.value.trim();
+    render();
+  });
+
   clearBtn.addEventListener('click', () => {
     searchInput.value = '';
     searchQuery = '';
@@ -731,13 +902,19 @@
   resetBtn.addEventListener('click', () => {
     searchInput.value = '';
     searchQuery = '';
+    ingredientInput.value = '';
+    ingredientQuery = '';
     clearBtn.classList.remove('visible');
     activeCategories.clear();
     activeDiets.clear();
+    activeStatuses.clear();
     sortSelect.value = 'name-asc';
     document.querySelectorAll('.tag-btn').forEach(btn => btn.classList.remove('active'));
     render();
   });
+
+  favoritesFilterBtn.addEventListener('click', () => toggleStatusFilter('favorite', favoritesFilterBtn));
+  madeFilterBtn.addEventListener('click', () => toggleStatusFilter('made', madeFilterBtn));
 
   modalClose.addEventListener('click', closeModal);
   modalOverlay.addEventListener('click', e => { if (e.target === modalOverlay) closeModal(); });
@@ -759,10 +936,14 @@
     searchInput.placeholder = t('searchPlaceholder');
 
     // Filter labels
-    const filterLabels = document.querySelectorAll('.filter-group > label');
-    if (filterLabels[0]) filterLabels[0].textContent = t('categoryLabel');
-    if (filterLabels[1]) filterLabels[1].textContent = t('dietLabel');
-    if (filterLabels[2]) filterLabels[2].textContent = t('sortLabel');
+    document.getElementById('categoryLabel').textContent = t('categoryLabel');
+    document.getElementById('dietLabel').textContent = t('dietLabel');
+    document.getElementById('ingredientFilterLabel').textContent = t('ingredientFilterLabel');
+    document.getElementById('statusLabel').textContent = t('statusLabel');
+    document.getElementById('sortLabel').textContent = t('sortLabel');
+    ingredientInput.placeholder = t('ingredientPlaceholder');
+    favoritesFilterBtn.textContent = t('favoritesOnly');
+    madeFilterBtn.textContent = t('madeOnly');
 
     // Sort options
     const sortOptions = sortSelect.querySelectorAll('option');

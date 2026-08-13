@@ -34,15 +34,26 @@
     <section class="filters-bar">
       <div class="filters-row">
         <div class="filter-group">
-          <label>Category</label>
+          <label id="categoryLabel">Category</label>
           <div class="tag-filters" id="categoryFilters"></div>
         </div>
         <div class="filter-group">
-          <label>Diet</label>
+          <label id="dietLabel">Diet</label>
           <div class="tag-filters" id="dietFilters"></div>
         </div>
+        <div class="filter-group ingredient-filter-group">
+          <label id="ingredientFilterLabel">Ingredients</label>
+          <input type="text" id="ingredientInput" class="ingredient-input" placeholder="Filter by ingredients you have...">
+        </div>
         <div class="filter-group">
-          <label>Sort by</label>
+          <label id="statusLabel">Status</label>
+          <div class="tag-filters" id="statusFilters">
+            <button type="button" class="tag-btn" id="favoritesFilterBtn" data-status="favorite">Favorites</button>
+            <button type="button" class="tag-btn" id="madeFilterBtn" data-status="made">Made</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <label id="sortLabel">Sort by</label>
           <select id="sortSelect">
             <option value="name-asc">Name (A → Z)</option>
             <option value="name-desc">Name (Z → A)</option>
@@ -69,7 +80,7 @@
   </main>
 
   <footer>
-    <p><a href="https://github.com/migueljrodrigues/healthy-recipes" target="_blank" rel="noopener noreferrer">GitHub</a> | v1.3.0</p>
+    <p><a href="https://github.com/migueljrodrigues/healthy-recipes" target="_blank" rel="noopener noreferrer">GitHub</a> | v1.4.0</p>
   </footer>
 
   <script src="js/recipes.js"></script>
