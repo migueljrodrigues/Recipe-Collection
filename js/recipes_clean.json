@@ -3949,5 +3949,115 @@
         ]
       }
     }
+  },
+  {
+    "id": 58,
+    "source": "https://www.yummytoddlerfood.com/no-bake-chocolate-cashew-cookies/#wprm-recipe-container-3695",
+    "translations": {
+      "en": {
+        "title": "No-Bake Chocolate Cashew Cookies",
+        "description": "Soft no-bake cookies made with cashews, Medjool dates, cocoa, vanilla, and coconut for an easy naturally sweet treat.",
+        "tags": ["dessert", "snack", "no-bake", "gluten-free", "dairy-free"],
+        "servings": "",
+        "prepTime": "15 min + 30-60 min soaking",
+        "nutrition": null,
+        "ingredients": [
+          "193.5 g cashews",
+          "147 g pitted Medjool dates",
+          "1 tsp vanilla",
+          "3 tbsp cocoa powder",
+          "2 tbsp shredded unsweetened coconut"
+        ],
+        "instructions": [
+          "Place the cashews in a medium bowl and cover with water. Let sit for 30 to 60 minutes to soften.",
+          "Drain the cashews and pat them dry with a paper towel.",
+          "Remove the pits from the dates if needed.",
+          "Add the cashews to a food processor with the dates, vanilla, cocoa powder, and shredded coconut.",
+          "Pulse, stopping to scrape down the sides often, until the mixture forms a relatively smooth, paste-like dough.",
+          "Use a tablespoon to portion the dough and roll each piece in your palm.",
+          "Press into sprinkles if desired. If the dough gets sticky, wash your hands or chill the dough for a few minutes.",
+          "Serve chilled or at room temperature."
+        ]
+      },
+      "pt": {
+        "title": "Bolachinhas de Caju e Chocolate Sem Forno",
+        "description": "Bolachinhas macias sem forno feitas com cajus, tâmaras Medjool, cacau, baunilha e coco para um doce simples e naturalmente adoçado.",
+        "tags": ["sobremesa", "lanche", "sem-forno", "sem-glúten", "sem-lactose"],
+        "servings": "",
+        "prepTime": "15 min + 30-60 min de demolha",
+        "nutrition": null,
+        "ingredients": [
+          "193,5 g de cajus",
+          "147 g de tâmaras Medjool sem caroço",
+          "1 colher de chá de baunilha",
+          "3 colheres de sopa de cacau em pó",
+          "2 colheres de sopa de coco ralado sem açúcar"
+        ],
+        "instructions": [
+          "Coloque os cajus numa tigela média e cubra com água. Deixe de molho por 30 a 60 minutos para amolecer.",
+          "Escorra os cajus e seque-os com papel de cozinha.",
+          "Retire os caroços das tâmaras, se necessário.",
+          "Junte no processador os cajus, as tâmaras, a baunilha, o cacau em pó e o coco ralado.",
+          "Triture em pulsos, parando para raspar as laterais, até obter uma massa relativamente lisa e pastosa.",
+          "Use uma colher de sopa para porcionar a massa e enrole cada porção nas palmas das mãos.",
+          "Passe por granulado, se quiser. Se a massa ficar pegajosa, lave as mãos ou leve a massa ao frigorífico por alguns minutos.",
+          "Sirva fria ou à temperatura ambiente."
+        ]
+      }
+    }
+  },
+  {
+    "id": 59,
+    "source": "https://reallittlemeals.com/post/peanut-butter-chocolate-fudge/",
+    "translations": {
+      "en": {
+        "title": "Peanut Butter Chocolate Fudge",
+        "description": "A simple freezer fudge made with peanut butter, coconut oil, cocoa powder, maple syrup, and vanilla.",
+        "tags": ["dessert", "snack", "no-bake", "freezer-friendly", "chocolate"],
+        "servings": "",
+        "prepTime": "10 min + 1 hr freezing",
+        "nutrition": null,
+        "ingredients": [
+          "1 cup peanut butter",
+          "1/3 cup melted coconut oil",
+          "1/4 cup cocoa powder",
+          "1/4 cup maple syrup",
+          "1 tsp vanilla extract"
+        ],
+        "instructions": [
+          "Line an 8x8-inch dish or a loaf pan with parchment paper, leaving some overhang for easy removal.",
+          "In a mixing bowl, combine the peanut butter, melted coconut oil, cocoa powder, maple syrup, and vanilla extract.",
+          "Stir until smooth and well combined.",
+          "Pour the mixture into the prepared pan and spread it evenly with a spatula.",
+          "Place in the freezer for at least 1 hour, or until firm.",
+          "Lift the fudge out using the parchment paper and cut into squares or rectangles.",
+          "Serve immediately or store in an airtight container in the freezer for up to 1 week."
+        ]
+      },
+      "pt": {
+        "title": "Fudge de Chocolate com Manteiga de Amendoim",
+        "description": "Um fudge simples de congelador feito com manteiga de amendoim, óleo de coco, cacau em pó, xarope de ácer e baunilha.",
+        "tags": ["sobremesa", "lanche", "sem-forno", "congelável", "chocolate"],
+        "servings": "",
+        "prepTime": "10 min + 1 h de congelação",
+        "nutrition": null,
+        "ingredients": [
+          "1 chávena de manteiga de amendoim",
+          "1/3 chávena de óleo de coco derretido",
+          "1/4 chávena de cacau em pó",
+          "1/4 chávena de xarope de ácer",
+          "1 colher de chá de extrato de baunilha"
+        ],
+        "instructions": [
+          "Forre uma travessa de 20x20 cm ou uma forma de bolo inglês com papel vegetal, deixando sobra nas laterais.",
+          "Numa tigela, misture a manteiga de amendoim, o óleo de coco derretido, o cacau em pó, o xarope de ácer e o extrato de baunilha.",
+          "Mexa até ficar liso e bem incorporado.",
+          "Deite a mistura na forma preparada e alise com uma espátula.",
+          "Leve ao congelador por pelo menos 1 hora, ou até firmar.",
+          "Retire usando o papel vegetal e corte em quadrados ou retângulos.",
+          "Sirva de imediato ou conserve num recipiente hermético no congelador por até 1 semana."
+        ]
+      }
+    }
   }
 ]

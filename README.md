@@ -1,6 +1,6 @@
 # 🍽️ Recipe Collection
 
-A curated collection of 57 sweet and savory recipes — browse, search, and filter by category, diet, nutrition, and more. Built as a static site for GitHub Pages.
+A curated collection of 59 sweet and savory recipes — browse, search, and filter by category, diet, nutrition, and more. Built as a static site for GitHub Pages.
 
 🔗 **Live Demo**: https://migueljrodrigues.github.io/healthy-recipes/
 
@@ -54,7 +54,7 @@ healthy-recipes/
 ├── css/
 │   └── styles.css      # All styles
 ├── js/
-│   ├── recipes_clean.json  # Recipe data (57 recipes in English & Portuguese)
+│   ├── recipes_clean.json  # Recipe data (59 recipes in English & Portuguese)
 │   ├── recipes.js          # Legacy recipe data
 │   └── app.js              # Search, filter, sort & modal logic
 └── README.md
@@ -62,7 +62,7 @@ healthy-recipes/
 
 ## Recipe Collection
 
-**57 recipes** including:
+**59 recipes** including:
 - High-protein dishes (chicken crust pizza, protein mozzarella sticks, etc.)
 - Low-carb & keto options (zucchini wraps, cabbage lasagna, etc.)
 - Healthy desserts (protein cookies, cottage cheese cookie dough, frozen grape ice cream, etc.)
