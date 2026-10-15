@@ -4059,5 +4059,487 @@
         ]
       }
     }
+  },
+  {
+    "id": 60,
+    "source": "https://thechefoutwest.com/cheeseburger-wellington/",
+    "translations": {
+      "en": {
+        "title": "Burger Wellington",
+        "description": "A cheeseburger stack wrapped in puff pastry with caramelized onions, pickles, and crispy oven fries.",
+        "tags": ["main-course", "burger", "comfort-food", "savory", "dinner"],
+        "servings": "2 large Wellingtons",
+        "prepTime": "1 hr 15 min",
+        "nutrition": null,
+        "ingredients": [
+          "2 sheets puff pastry (thawed)",
+          "4 small burger patties (2-3 oz each)",
+          "4 small squares cheddar cheese",
+          "4-6 pickle slices",
+          "1/3 cup caramelized onions",
+          "Burger sauce",
+          "1 egg (beaten, for egg wash)",
+          "White sesame seeds",
+          "Flaky salt",
+          "--- Quick Caramelized Onions ---",
+          "1 large onion (thinly sliced)",
+          "1 tbsp olive oil",
+          "Pinch of salt",
+          "1/2 tsp sugar (optional)",
+          "Splash of water as needed",
+          "--- Crispy Oven Fries ---",
+          "3-4 russet potatoes (cut into fries)",
+          "1 tbsp olive oil",
+          "Salt (to taste)"
+        ],
+        "instructions": [
+          "Preheat the oven to 425°F and soak the cut potatoes in cold water for at least 30 minutes.",
+          "Cook the caramelized onions in olive oil over medium heat until soft, then reduce to medium-low and cook until deeply golden and jammy.",
+          "Season the burger patties with salt and pepper and sear in a hot pan for 2-3 minutes per side until just cooked through.",
+          "Drain and dry the potatoes thoroughly, toss with olive oil and salt, and bake on a lined tray for 25-35 minutes, flipping halfway.",
+          "Lightly grease two small bowls and cut puff pastry into roughly 7x7 inch squares, laying one square over each bowl.",
+          "Layer the patty, cheddar, burger sauce, pickles, caramelized onions, second patty, and second cheddar square inside the pastry.",
+          "Fold the pastry corners up and over the stack, pinch the seams tight, and invert onto a parchment-lined tray seam-side down.",
+          "Brush with egg wash, sprinkle with sesame seeds and flaky salt, then bake at 350°F for 30-35 minutes until deep golden and crisp.",
+          "Rest for 5 minutes, slice in half, and serve with the fries and extra burger sauce."
+        ]
+      },
+      "pt": {
+        "title": "Wellington de Hambúrguer",
+        "description": "Um empadão de hambúrguer com queijo envolto em massa folhada, cebola caramelizada, pickles e batatas fritas no forno.",
+        "tags": ["prato-principal", "hambúrguer", "comfort-food", "salgado", "jantar"],
+        "servings": "2 grandes",
+        "prepTime": "1 h 15 min",
+        "nutrition": null,
+        "ingredients": [
+          "2 folhas de massa folhada (descongeladas)",
+          "4 hambúrgueres pequenos (2-3 oz cada)",
+          "4 quadrados pequenos de cheddar",
+          "4-6 fatias de pickle",
+          "1/3 chávena de cebola caramelizada",
+          "Molho de hambúrguer",
+          "1 ovo (batido, para pincelar)",
+          "Sementes de sésamo branco",
+          "Sal grosso",
+          "--- Cebola Caramelizada ---",
+          "1 cebola grande (fatiada)",
+          "1 colher de sopa de azeite",
+          "Uma pitada de sal",
+          "1/2 colher de chá de açúcar (opcional)",
+          "Um pouco de água, conforme necessário",
+          "--- Batatas Fritas no Forno ---",
+          "3-4 batatas russets (cortadas em palitos)",
+          "1 colher de sopa de azeite",
+          "Sal a gosto"
+        ],
+        "instructions": [
+          "Pré-aqueça o forno a 425°F e deixe as batatas de molho em água fria durante pelo menos 30 minutos.",
+          "Cozinhe a cebola caramelizada em azeite em lume médio até amolecer e depois reduza para médio-baixo até ficar bem dourada e pegajosa.",
+          "Tempere os hambúrgueres com sal e pimenta e sele numa frigideira quente 2-3 minutos por lado até ficarem apenas cozinhados.",
+          "Escorra e seque bem as batatas, misture com azeite e sal e leve ao forno em tabuleiro forrado 25-35 minutos, virando a meio.",
+          "Unte levemente dois bowls pequenos e corte a massa folhada em quadrados de cerca de 18x18 cm, colocando um sobre cada bowl.",
+          "Camadas: hambúrguer, cheddar, molho de hambúrguer, pickles, cebola caramelizada, segundo hambúrguer e segundo cheddar.",
+          "Dobre as pontas da massa por cima do recheio, aperte bem as costuras e vire sobre um tabuleiro com papel vegetal com a costura voltada para baixo.",
+          "Pincele com ovo, polvilhe com sésamo e sal grosso e leve ao forno a 350°F durante 30-35 minutos até ficar dourado e crocante.",
+          "Deixe repousar 5 minutos, corte ao meio e sirva com as batatas e molho extra."
+        ]
+      }
+    }
+  },
+  {
+    "id": 61,
+    "source": "https://www.facebook.com/reel/1387732456758971",
+    "translations": {
+      "en": {
+        "title": "Hidden Veg Cookie Fries",
+        "description": "Soft cookie fries made with chickpeas, peanut butter, oat flour, and dark chocolate for a hidden-veg sweet snack.",
+        "tags": ["dessert", "snack", "chickpea", "chocolate", "high-protein"],
+        "servings": "8-12 large cookie fries",
+        "prepTime": "25 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 x 400g tin chickpeas, drained and dried very well",
+          "100g smooth peanut butter",
+          "80g honey",
+          "50g packed brown sugar",
+          "1 tsp vanilla extract",
+          "80g oat flour",
+          "50g plain flour",
+          "1/2 tsp baking powder",
+          "Pinch of salt",
+          "100g dark chocolate chips",
+          "Optional: flaky sea salt"
+        ],
+        "instructions": [
+          "Drain and rinse the chickpeas well, then pat them completely dry.",
+          "Blend the chickpeas, peanut butter, honey, and vanilla until completely smooth.",
+          "Mix in the brown sugar, oat flour, plain flour, baking powder, and salt until you get a slightly sticky cookie dough.",
+          "Fold through most of the chocolate chips and rest the dough for a minute so the flour absorbs moisture.",
+          "Press the dough into a rough rectangle 1.5-2 cm thick and cut into 8-12 chunky fry shapes.",
+          "Place on a lined baking tray, press the remaining chocolate chips over the top, and bake at 180°C fan for 14-18 minutes.",
+          "Leave to firm up for 10 minutes before moving them and finish with a little flaky sea salt if desired."
+        ]
+      },
+      "pt": {
+        "title": "Batatas de Bolacha com Legumes Escondidos",
+        "description": "Batatas de bolacha macias feitas com grão-de-bico, manteiga de amendoim, farinha de aveia e chocolate preto para um lanche doce com legumes escondidos.",
+        "tags": ["sobremesa", "lanche", "grão-de-bico", "chocolate", "proteína-alta"],
+        "servings": "8-12 batatas grandes",
+        "prepTime": "25 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 lata de grão-de-bico de 400 g, escorrido e muito bem seco",
+          "100 g de manteiga de amendoim",
+          "80 g de mel",
+          "50 g de açúcar mascavado",
+          "1 colher de chá de baunilha",
+          "80 g de farinha de aveia",
+          "50 g de farinha simples",
+          "1/2 colher de chá de fermento em pó",
+          "Uma pitada de sal",
+          "100 g de gotas de chocolate preto",
+          "Opcional: sal marinho em flocos"
+        ],
+        "instructions": [
+          "Escorra e lave bem o grão-de-bico e depois seque-o muito bem.",
+          "Triture o grão-de-bico, a manteiga de amendoim, o mel e a baunilha até ficar totalmente liso.",
+          "Misture o açúcar mascavado, a farinha de aveia, a farinha simples, o fermento e o sal até obter uma massa ligeiramente pegajosa.",
+          "Junte a maioria das gotas de chocolate e deixe a massa repousar um minuto para a farinha absorver a humidade.",
+          "Pressione a massa num retângulo grosso e corte em 8-12 formas de batata.",
+          "Coloque num tabuleiro forrado, cubra com o restante chocolate e leve ao forno a 180°C com ventilação durante 14-18 minutos.",
+          "Deixe endurecer 10 minutos antes de mexer e termine com sal marinho em flocos, se desejar."
+        ]
+      }
+    }
+  },
+  {
+    "id": 62,
+    "source": "https://www.facebook.com/reel/4579257232395899",
+    "translations": {
+      "en": {
+        "title": "Hidden Veg Mac and Cheese",
+        "description": "Creamy macaroni made with roasted sweet potato, cauliflower, bell pepper, onion, and cheddar for a veggie-packed comfort dinner.",
+        "tags": ["main-course", "comfort-food", "vegetarian", "family", "hidden-veg"],
+        "servings": "4 servings",
+        "prepTime": "45 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 sweet potato",
+          "1 cauliflower",
+          "1 red bell pepper",
+          "1 small yellow onion",
+          "1 tbsp oil",
+          "1/2 tsp salt",
+          "1 cup milk",
+          "2 tsp garlic powder",
+          "2 tsp Dijon mustard",
+          "2 tsp cornstarch",
+          "2 cups shredded cheddar",
+          "16 oz elbow macaroni"
+        ],
+        "instructions": [
+          "Roast the sweet potato, cauliflower, bell pepper, and onion at 400°F for 30-35 minutes.",
+          "Cook the macaroni according to the package instructions.",
+          "Blend the roasted vegetables with the milk, garlic powder, Dijon mustard, cornstarch, and cheddar until smooth.",
+          "Heat the sauce gently, mix it with the pasta, and serve immediately."
+        ]
+      },
+      "pt": {
+        "title": "Macarrão com Queijo e Legumes Escondidos",
+        "description": "Macarrão cremoso com batata-doce assada, couve-flor, pimento vermelho, cebola e cheddar para um jantar reconfortante cheio de legumes.",
+        "tags": ["prato-principal", "comfort-food", "vegetariano", "família", "legumes-escondidos"],
+        "servings": "4 doses",
+        "prepTime": "45 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 batata-doce",
+          "1 couve-flor",
+          "1 pimento vermelho",
+          "1 cebola amarela pequena",
+          "1 colher de sopa de óleo",
+          "1/2 colher de chá de sal",
+          "1 chávena de leite",
+          "2 colheres de chá de alho em pó",
+          "2 colheres de chá de mostarda Dijon",
+          "2 colheres de chá de amido de milho",
+          "2 chávenas de cheddar ralado",
+          "16 oz de macarrão tipo cotovelo"
+        ],
+        "instructions": [
+          "Asse a batata-doce, o couve-flor, o pimento e a cebola a 200°C durante 30-35 minutos.",
+          "Cozinhe o macarrão conforme as instruções da embalagem.",
+          "Triture os legumes assados com o leite, alho em pó, mostarda Dijon, amido de milho e cheddar até ficar liso.",
+          "Aqueça a molho suavemente, misture com o macarrão e sirva de imediato."
+        ]
+      }
+    }
+  },
+  {
+    "id": 63,
+    "source": "https://plantyou.com/purple-pasta/",
+    "translations": {
+      "en": {
+        "title": "Purple Pasta",
+        "description": "Creamy vegan purple cabbage pasta made with cashews and lemon in a silky plant-based sauce.",
+        "tags": ["main-course", "pasta", "vegan", "plant-based", "easy"],
+        "servings": "2-4 servings",
+        "prepTime": "25 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 lb pasta of choice, dry",
+          "1 yellow onion, chopped",
+          "2 cloves garlic, minced or chopped",
+          "1/4 head purple cabbage, roughly chopped",
+          "1/2 cup water",
+          "--- To the blender ---",
+          "1 tsp salt",
+          "3/4 cup water",
+          "1/2 lemon, juiced",
+          "1 cup cashews, pre-soaked"
+        ],
+        "instructions": [
+          "Cook the pasta according to package directions, reserving at least 1/2 cup of pasta water before draining.",
+          "Add oil, onion, garlic, and cabbage to a pan and saute for 3-5 minutes until the cabbage softens.",
+          "Lower the heat, add the water, cover, and steam until the cabbage becomes very soft and the water turns blue.",
+          "Transfer the cabbage mixture to a blender with the cashews, additional water, lemon, and salt and blend until smooth.",
+          "Pour the sauce into the cooked pasta and stir until coated. Thin with pasta water as needed."
+        ]
+      },
+      "pt": {
+        "title": "Massa Roxa",
+        "description": "Massa cremosa e vegana com repolho roxo, cajus e limão, num molho suave e vegetal.",
+        "tags": ["prato-principal", "massa", "vegano", "plant-based", "fácil"],
+        "servings": "2-4 doses",
+        "prepTime": "25 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 lb de massa de escolha, seca",
+          "1 cebola amarela, picada",
+          "2 dentes de alho, picados",
+          "1/4 de repolho roxo, picado",
+          "1/2 chávena de água",
+          "--- Para o liquidificador ---",
+          "1 colher de chá de sal",
+          "3/4 de chávena de água",
+          "1/2 limão, espremido",
+          "1 chávena de cajus, demolhados"
+        ],
+        "instructions": [
+          "Cozinhe a massa conforme as instruções da embalagem, reservando pelo menos 1/2 chávena de água da massa antes de escorrer.",
+          "Coloque azeite, cebola, alho e repolho numa panela e salteie 3-5 minutos até o repolho amolecer.",
+          "Baixe o lume, adicione a água, tape e cozinhe em vapor até o repolho ficar macio e a água ficar azulada.",
+          "Transfira a mistura para um liquidificador com os cajus, mais água, limão e sal e bata até ficar lisa.",
+          "Deite o molho sobre a massa e misture até cobrir. Ajuste com água da massa conforme necessário."
+        ]
+      }
+    }
+  },
+  {
+    "id": 64,
+    "source": "https://www.facebook.com/reel/1606820414481973",
+    "translations": {
+      "en": {
+        "title": "Cookie Dough Chocolate Bars",
+        "description": "No-bake chocolate bars with a creamy peanut butter cookie dough center and a smooth dark chocolate shell.",
+        "tags": ["dessert", "snack", "no-bake", "chocolate", "peanut-butter"],
+        "servings": "8-12 bars",
+        "prepTime": "20 min + freezing",
+        "nutrition": null,
+        "ingredients": [
+          "1/2 cup natural peanut butter",
+          "3 tbsp maple syrup",
+          "1 cup almond flour",
+          "1/4 cup dark chocolate chips",
+          "1 tsp vanilla extract",
+          "Pinch of fleur de sel",
+          "Dark chocolate for coating"
+        ],
+        "instructions": [
+          "Mix the peanut butter, maple syrup, almond flour, chocolate chips, vanilla, and fleur de sel until thick and dough-like.",
+          "Break the dough into small chunks and place it inside a chocolate bar mold.",
+          "Pour melted dark chocolate over the filling until fully covered.",
+          "Freeze for 1-2 hours until firm.",
+          "Remove from the mold and enjoy the creamy cookie dough center with a rich chocolate shell."
+        ]
+      },
+      "pt": {
+        "title": "Barrinhas de Massa de Bolacha com Chocolate",
+        "description": "Barrinhas sem forno com centro cremoso de massa de bolacha de manteiga de amendoim e cobertura de chocolate negro.",
+        "tags": ["sobremesa", "lanche", "sem-forno", "chocolate", "manteiga-de-amendoim"],
+        "servings": "8-12 barrinhas",
+        "prepTime": "20 min + congelação",
+        "nutrition": null,
+        "ingredients": [
+          "1/2 chávena de manteiga de amendoim natural",
+          "3 colheres de sopa de xarope de ácer",
+          "1 chávena de farinha de amêndoa",
+          "1/4 de chávena de gotas de chocolate negro",
+          "1 colher de chá de baunilha",
+          "Uma pitada de fleur de sel",
+          "Chocolate negro para cobrir"
+        ],
+        "instructions": [
+          "Misture a manteiga de amendoim, o xarope de ácer, a farinha de amêndoa, as gotas de chocolate, a baunilha e o fleur de sel até obter uma massa espessa e semelhante a massa.",
+          "Parta a massa em pedaços pequenos e coloque dentro de um molde de barras de chocolate.",
+          "Deite chocolate derretido por cima do recheio até cobrir tudo.",
+          "Leve ao congelador 1-2 horas até ficar firme.",
+          "Retire do molde e desfrute do centro cremoso de massa com uma cobertura rica em chocolate."
+        ]
+      }
+    }
+  },
+  {
+    "id": 65,
+    "source": "https://www.facebook.com/reel/1080575207749777",
+    "translations": {
+      "en": {
+        "title": "Coconut Milk Powder Dessert",
+        "description": "A quick coconut dessert made with cream, grated coconut, and milk powder.",
+        "tags": ["dessert", "snack", "coconut", "easy"],
+        "servings": "",
+        "prepTime": "10 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 creme de leite",
+          "200 g grated coconut",
+          "200 g milk powder"
+        ],
+        "instructions": [
+          "Mix the cream, grated coconut, and milk powder in a bowl until evenly combined.",
+          "Chill until firm enough to serve or shape as desired.",
+          "Serve cold as a simple coconut dessert."
+        ]
+      },
+      "pt": {
+        "title": "Sobremesa de Coco com Leite em Pó",
+        "description": "Uma sobremesa rápida de coco feita com creme, coco ralado e leite em pó.",
+        "tags": ["sobremesa", "lanche", "coco", "fácil"],
+        "servings": "",
+        "prepTime": "10 min",
+        "nutrition": null,
+        "ingredients": [
+          "1 creme de leite",
+          "200 g de coco ralado",
+          "200 g de leite em pó"
+        ],
+        "instructions": [
+          "Misture o creme, o coco ralado e o leite em pó numa tigela até ficarem bem combinados.",
+          "Leve ao frio até ficar firme suficiente para servir ou moldar.",
+          "Sirva frio como uma sobremesa simples de coco."
+        ]
+      }
+    }
+  },
+  {
+    "id": 66,
+    "source": "https://www.facebook.com/reel/2146731282861960",
+    "translations": {
+      "en": {
+        "title": "Three-Ingredient Cheese Balls",
+        "description": "Easy cheese bites made with mozzarella, corn starch, and egg — ideal for frying or baking.",
+        "tags": ["snack", "appetizer", "brazilian", "fried", "air-fryer"],
+        "servings": "",
+        "prepTime": "20 min",
+        "nutrition": null,
+        "ingredients": [
+          "200 g grated mozzarella",
+          "3 tbsp corn starch",
+          "1 egg",
+          "Salt to taste"
+        ],
+        "instructions": [
+          "In a bowl, mix the grated mozzarella, corn starch, and egg until a homogeneous dough forms.",
+          "Season with salt and mix well.",
+          "Shape small balls with the mixture.",
+          "To fry: cook in hot oil until golden brown.",
+          "To bake or air fry: freeze for 30 minutes before cooking to help maintain the shape."
+        ]
+      },
+      "pt": {
+        "title": "Bolinha de Queijo com 3 Ingredientes",
+        "description": "Petiscos fáceis de queijo feitos com mussarela, amido de milho e ovo — perfeitos para fritar ou assar.",
+        "tags": ["lanche", "entrada", "brasileiro", "frito", "air-fryer"],
+        "servings": "",
+        "prepTime": "20 min",
+        "nutrition": null,
+        "ingredients": [
+          "200 g de mussarela ralada",
+          "3 colheres de sopa de amido de milho",
+          "1 ovo",
+          "Sal a gosto"
+        ],
+        "instructions": [
+          "Numa tigela, misture a mussarela, o amido de milho e o ovo até formar uma massa homogénea.",
+          "Acerte o sal e misture bem.",
+          "Faça pequenas bolinhas com a massa.",
+          "Para fritar: frite em óleo quente até ficarem douradas.",
+          "Para forno ou air fryer: leve ao congelador por 30 minutos antes de cozinhar, para manter a forma."
+        ]
+      }
+    }
+  },
+  {
+    "id": 67,
+    "source": "https://www.facebook.com/reel/1079011478162647",
+    "translations": {
+      "en": {
+        "title": "Mini Baguette Pizzas",
+        "description": "Freezer-friendly mini baguette pizzas with soft dough, pizza sauce, and mozzarella.",
+        "tags": ["main-course", "pizza", "freezer-friendly", "bread", "family"],
+        "servings": "12 mini pizzas",
+        "prepTime": "1 hr 20 min",
+        "nutrition": null,
+        "ingredients": [
+          "130 ml lukewarm milk (38°C)",
+          "230 ml lukewarm water (38°C)",
+          "20 g sugar",
+          "7 g instant yeast",
+          "500 g bread or all-purpose flour",
+          "8 g salt",
+          "--- Filling ---",
+          "Pizza sauce",
+          "300 g grated mozzarella",
+          "Garlic parsley oil for after cooking"
+        ],
+        "instructions": [
+          "Whisk the milk, water, sugar, and yeast together. Add the flour and salt and mix until combined.",
+          "Cover and let the dough rest for 1 hour.",
+          "Mix the filling ingredients and prepare the pizza sauce.",
+          "Divide the dough into 12 pieces and flatten each one, adding sauce and cheese to the center before sealing.",
+          "Flip seam-side down, gently roll into a baguette shape, and rest for 20 minutes.",
+          "Bake at 220°C until just set, or freeze briefly before storing for later use.",
+          "When ready to eat, bake straight from frozen at 210°C for 5-8 minutes, brushing with garlic parsley oil after cooking."
+        ]
+      },
+      "pt": {
+        "title": "Mini Pizzas de Baguete",
+        "description": "Mini pizzas de baguete congeláveis com massa suave, molho de pizza e mussarela.",
+        "tags": ["prato-principal", "pizza", "congelável", "pão", "família"],
+        "servings": "12 mini pizzas",
+        "prepTime": "1 h 20 min",
+        "nutrition": null,
+        "ingredients": [
+          "130 ml de leite morno (38°C)",
+          "230 ml de água morna (38°C)",
+          "20 g de açúcar",
+          "7 g de fermento instantâneo",
+          "500 g de farinha de pão ou farinha de trigo",
+          "8 g de sal",
+          "--- Recheio ---",
+          "Molho de pizza",
+          "300 g de mussarela ralada",
+          "Óleo de alho e salsa para depois de cozinhar"
+        ],
+        "instructions": [
+          "Misture o leite, a água, o açúcar e o fermento. Acrescente a farinha e o sal e misture até tudo ficar combinado.",
+          "Tape e deixe a massa descansar 1 hora.",
+          "Prepare o molho e os ingredientes do recheio.",
+          "Divida a massa em 12 pedaços, achate cada um, adicione molho e queijo no centro e feche bem.",
+          "Vire com a costura para baixo, enrole em formato de baguete e deixe descansar 20 minutos.",
+          "Leve ao forno a 220°C até começar a cozinhar, ou congele primeiro para guardar mais tarde.",
+          "Quando estiver pronta para comer, leve ao forno direto do congelador a 210°C durante 5-8 minutos e pincel com óleo de alho e salsa ao sair."
+        ]
+      }
+    }
   }
 ]
