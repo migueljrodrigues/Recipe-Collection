@@ -14,6 +14,7 @@
       statusLabel: 'Status',
       favoritesOnly: 'Favorites',
       madeOnly: 'Made',
+      healthyOnly: 'Healthy',
       ingredientChip: 'Ingredients',
       sortLabel: 'Sort by',
       sortNameAsc: 'Name (A → Z)',
@@ -57,6 +58,7 @@
       statusLabel: 'Estado',
       favoritesOnly: 'Favoritas',
       madeOnly: 'Feitas',
+      healthyOnly: 'Saudáveis',
       ingredientChip: 'Ingredientes',
       sortLabel: 'Ordenar por',
       sortNameAsc: 'Nome (A → Z)',
@@ -459,6 +461,7 @@
   const dietContainer = document.getElementById('dietFilters');
   const favoritesFilterBtn = document.getElementById('favoritesFilterBtn');
   const madeFilterBtn = document.getElementById('madeFilterBtn');
+  const healthyFilterBtn = document.getElementById('healthyFilterBtn');
   const sortSelect = document.getElementById('sortSelect');
   const resetBtn = document.getElementById('resetFilters');
   const recipesGrid = document.getElementById('recipesGrid');
@@ -557,7 +560,20 @@
   function matchesStatusFilters(recipe) {
     if (activeStatuses.has('favorite') && !isFavorite(recipe)) return false;
     if (activeStatuses.has('made') && !isMade(recipe)) return false;
+    if (activeStatuses.has('healthy') && !isHealthyRecipe(recipe)) return false;
     return true;
+  }
+
+  function isHealthyRecipe(recipe) {
+    const healthyTags = new Set([
+      'high-protein', 'low-carb', 'vegan', 'gluten-free', 'sugar-free',
+      'low-calorie', 'keto', 'weight-loss', 'dairy-free', 'flourless'
+    ]);
+    const tags = new Set([
+      ...(getTranslation(recipe, 'en').tags || []),
+      ...(getTranslation(recipe, 'pt').tags || [])
+    ]);
+    return [...tags].some(tag => healthyTags.has(tag));
   }
 
   function highlightText(text, query) {
@@ -658,7 +674,12 @@
     activeStatuses.forEach(status => {
       const chip = document.createElement('span');
       chip.className = 'active-tag';
-      chip.innerHTML = `${escapeHTML(status === 'favorite' ? t('favoritesOnly') : t('madeOnly'))} <button data-kind="status" data-status="${escapeHTML(status)}">&times;</button>`;
+      const statusLabel = status === 'favorite'
+        ? t('favoritesOnly')
+        : status === 'made'
+          ? t('madeOnly')
+          : t('healthyOnly');
+      chip.innerHTML = `${escapeHTML(statusLabel)} <button data-kind="status" data-status="${escapeHTML(status)}">&times;</button>`;
       chip.querySelector('button').addEventListener('click', () => removeFilter('status', status));
       activeFiltersEl.appendChild(chip);
     });
@@ -915,6 +936,7 @@
 
   favoritesFilterBtn.addEventListener('click', () => toggleStatusFilter('favorite', favoritesFilterBtn));
   madeFilterBtn.addEventListener('click', () => toggleStatusFilter('made', madeFilterBtn));
+  healthyFilterBtn.addEventListener('click', () => toggleStatusFilter('healthy', healthyFilterBtn));
 
   modalClose.addEventListener('click', closeModal);
   modalOverlay.addEventListener('click', e => { if (e.target === modalOverlay) closeModal(); });
@@ -944,6 +966,7 @@
     ingredientInput.placeholder = t('ingredientPlaceholder');
     favoritesFilterBtn.textContent = t('favoritesOnly');
     madeFilterBtn.textContent = t('madeOnly');
+    healthyFilterBtn.textContent = t('healthyOnly');
 
     // Sort options
     const sortOptions = sortSelect.querySelectorAll('option');

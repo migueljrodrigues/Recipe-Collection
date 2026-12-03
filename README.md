@@ -1,14 +1,14 @@
 # 🍽️ Recipe Collection
 
-A curated collection of 73 sweet and savory recipes — browse, search, and filter by category, diet, nutrition, and more. Built as a static site for GitHub Pages.
+A curated collection of 52 sweet and savory recipes — browse, search, and filter by category, diet, nutrition, and more. Built as a static site for GitHub Pages.
 
-🔗 **Live Demo**: https://migueljrodrigues.github.io/healthy-recipes/
+🔗 **Live Demo**: https://migueljrodrigues.github.io/Recipe-Collection/
 
 ## Features
 
 - **Full-text search** — search across recipe names, ingredients, instructions, and tags (accent-insensitive)
 - **Ingredient filter** — narrow recipes by ingredients you already have using comma-separated terms
-- **Category, diet & status filters** — filter by dessert, main course, snack, high-protein, low-carb, vegan, favorites, and made recipes
+- **Category, diet & status filters** — filter by dessert, main course, snack, high-protein, low-carb, vegan, healthy, favorites, and made recipes
 - **Sorting** — sort by name, calories, protein, or prep time
 - **Favorite & made tracking** — mark recipes as favorited or already made, with state saved locally in your browser
 - **Detailed recipe modal** — view ingredients, step-by-step instructions, and nutrition info
@@ -18,11 +18,11 @@ A curated collection of 73 sweet and savory recipes — browse, search, and filt
 
 ## GitHub Repository
 
-Repository: https://github.com/migueljrodrigues/healthy-recipes
+Repository: https://github.com/migueljrodrigues/Recipe-Collection
 
 ## Deploy to GitHub Pages
 
-This site is already deployed at https://migueljrodrigues.github.io/healthy-recipes/
+This site is already deployed at https://migueljrodrigues.github.io/Recipe-Collection/
 
 To deploy your own fork:
 1. Fork this repository
@@ -30,7 +30,7 @@ To deploy your own fork:
 3. Under **Source**, select **Deploy from a branch**
 4. Choose `main` branch and `/ (root)` folder
 5. Click **Save**
-6. Your site will be live at `https://YOUR_USERNAME.github.io/healthy-recipes/`
+6. Your site will be live at `https://YOUR_USERNAME.github.io/Recipe-Collection/`
 
 ## Run Locally
 
@@ -49,12 +49,12 @@ Then visit `http://localhost:8000`.
 ## Project Structure
 
 ```
-healthy-recipes/
+Recipe-Collection/
 ├── index.html          # Main HTML page
 ├── css/
 │   └── styles.css      # All styles
 ├── js/
-│   ├── recipes_clean.json  # Recipe data (73 recipes in English & Portuguese)
+│   ├── recipes_clean.json  # Recipe data (52 recipes in English & Portuguese)
 │   ├── recipes.js          # Legacy recipe data
 │   └── app.js              # Search, filter, sort & modal logic
 └── README.md
@@ -62,7 +62,7 @@ healthy-recipes/
 
 ## Recipe Collection
 
-**73 recipes** including:
+**52 recipes** including:
 - High-protein dishes (chicken crust pizza, protein mozzarella sticks, etc.)
 - Low-carb & keto options (zucchini wraps, cabbage lasagna, etc.)
 - Healthy desserts (protein cookies, cottage cheese cookie dough, frozen grape ice cream, etc.)
